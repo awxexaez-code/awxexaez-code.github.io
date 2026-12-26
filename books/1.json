@@ -1,0 +1,286 @@
+{
+ "title": "กาลิเลโอ กาลิเลอี: คนที่หันกล้องขึ้นฟ้า",
+ "pages": [
+  {
+   "h": "กาลิเลโอ กาลิเลอีคือใคร",
+   "t": [
+    "กาลิเลโอ กาลิเลอี (Galileo Galilei) เป็นนักคณิตศาสตร์และนักวิทยาศาสตร์ชาวอิตาลี เขาหันกล้องโทรทรรศน์ขึ้นฟ้า จดสิ่งที่เห็น แล้วพิมพ์ให้คนทั้งยุโรปได้อ่าน",
+    "เขาไม่ใช่คนแรกที่ประดิษฐ์กล้อง และไม่ใช่คนแรกที่ส่องดวงจันทร์ด้วย โทมัส แฮร์ริออต (Thomas Harriot) ในอังกฤษส่องก่อนไม่นาน แต่แฮร์ริออตแทบไม่ได้เผยแพร่ผลงาน",
+    "สิ่งที่ทำให้กาลิเลโอพิเศษ คือเขาทำกล้องให้ดีขึ้น สังเกตซ้ำหลายคืน และใช้หลักฐานเถียงกับความเชื่อเก่า"
+   ],
+   "img": "1-portrait.jpg",
+   "cap": "ภาพเขียนกาลิเลโอตอนอายุราว 72 ปี โดยยุสตุส ซุสเตอร์มันส์ ค.ศ. 1636"
+  },
+  {
+   "h": "ลูกนักดนตรีที่ไม่อยากเป็นหมอ",
+   "t": [
+    "กาลิเลโอเกิดวันที่ 15 กุมภาพันธ์ 1564 ที่เมืองปิซา พ่อชื่อวินเชนโซ เป็นนักดนตรี",
+    "ปี 1581 เขาเข้าเรียนแพทย์ที่ปิซาเพื่อเอาใจพ่อ แต่ใจรักคณิตศาสตร์มากกว่า ปี 1585 จึงออกมาโดยไม่ได้ปริญญา สี่ปีต่อมาเขากลับไปเป็นอาจารย์คณิตศาสตร์ที่นั่น",
+    "ปี 1592 เขาย้ายมาสอนที่มหาวิทยาลัยปาดัว และอยู่นานถึง 18 ปี ที่นี่เขามีลูกสามคนกับมารีนา กัมบา (Marina Gamba) โดยไม่ได้แต่งงานกัน"
+   ],
+   "img": "1-bo.jpg",
+   "cap": "ภาพถ่ายปัจจุบัน: ลานเสาในปาลัซโซโบ อาคารเก่าแก่ของมหาวิทยาลัยปาดัว"
+  },
+  {
+   "h": "โลกก่อนมีกล้อง",
+   "t": [
+    "ตอนนั้นคนส่วนใหญ่เชื่อตามอริสโตเติลและปโตเลมี (Ptolemy) ว่าโลกอยู่นิ่งตรงกลาง ดวงจันทร์ ดวงอาทิตย์ และดาวทุกดวงหมุนรอบเรา ส่วนของบนฟ้าต้องกลมเกลี้ยงไร้ที่ติ",
+    "ความคิดนี้ไม่ได้โง่ เพราะเราไม่รู้สึกเลยว่าโลกกำลังเคลื่อนที่ และเราก็เห็นดวงอาทิตย์ขึ้นแล้วตกทุกวัน",
+    "ปัญหาคือทุกคนมีแค่ตาเปล่า จึงไม่มีใครเห็นรายละเอียดพอจะตรวจสอบว่าความเชื่อนี้ถูกหรือผิด"
+   ],
+   "img": "1-ptolemy.jpg",
+   "cap": "ภาพพิมพ์แผนที่ฟ้าแบบปโตเลมี โลกอยู่ตรงกลาง จากสมุดแผนที่ของเซลลาริอุส คริสต์ศตวรรษที่ 17"
+  },
+  {
+   "h": "โคเปอร์นิคัสย้ายโลกออกจากศูนย์กลาง",
+   "t": [
+    "นิโคเลาส์ โคเปอร์นิคัส (Nicolaus Copernicus) เกิดที่เมืองทอรูนในปี 1473 เขาทำงานให้ศาสนจักร และเคยเรียนแพทย์ที่ปาดัวเมืองนี้เอง",
+    "ปี 1543 ซึ่งเป็นปีที่เขาเสียชีวิต หนังสือของเขาพิมพ์ออกมา บอกว่าโลกหมุนรอบตัวเองและโคจรรอบดวงอาทิตย์",
+    "กาลิเลโอเห็นด้วย เขาเขียนบอกเคปเลอร์ (Kepler) ไว้ตั้งแต่ปี 1597 แต่ยังไม่กล้าพูดดัง ๆ เพราะขาดหลักฐานที่คนอื่นมองเห็นได้"
+   ],
+   "img": "1-helio.jpg",
+   "cap": "หน้าต้นฉบับลายมือของโคเปอร์นิคัส ดวงอาทิตย์ (Sol) อยู่ตรงกลางวงโคจร"
+  },
+  {
+   "h": "ทำไมเขาจึงสร้างกล้อง",
+   "t": [
+    "ปี 1608 ช่างในเนเธอร์แลนด์ทำท่อที่ใส่เลนส์แล้วเห็นของไกลดูใกล้ ปีต่อมาข่าวนี้มาถึงเวนิส กาลิเลโอจึงลงมือทำของตัวเอง",
+    "เหตุผลแรกไม่ใช่ดวงดาว เวนิสเป็นเมืองท่า กล้องช่วยให้เห็นเรือข้าศึกก่อนตาเปล่า ปลายเดือนสิงหาคม 1609 เขานำกล้องไปแสดงต่อเจ้าผู้ครองเวนิส แล้วได้ตำแหน่งอาจารย์ตลอดชีพพร้อมเงินเดือนที่สูงขึ้น",
+    "จากนั้นเขาก็เริ่มสงสัยว่า ถ้าหันกล้องขึ้นฟ้าจะเห็นอะไร"
+   ],
+   "img": "1-jmqww97w.jpg",
+   "cap": "ภาพพิมพ์ปี 1739 วาดราว 130 ปีหลังเหตุการณ์: กาลิเลโอแสดงกล้องต่อเจ้าผู้ครองเวนิส เดือนสิงหาคม 1609"
+  },
+  {
+   "h": "ขั้นที่ 1 ฝนเลนส์เอง",
+   "t": [
+    "กล้องรุ่นแรกของเขาขยายได้เพียงราว 3 เท่า เลนส์แว่นตาทั่วไปไม่ดีพอ เขาจึงหัดฝนเลนส์เอง",
+    "มีรายการซื้อของที่เขาจดไว้หลังจดหมายฉบับหนึ่ง ในนั้นมีลูกปืนใหญ่สำหรับใช้เป็นแบบฝนเลนส์ให้โค้ง ผงขัดทริโปลี ยางสน สักหลาดสำหรับขัดเงา และท่อออร์แกนดีบุกสำหรับทำลำกล้อง",
+    "เขาฝน ขัด ลองส่อง แล้วแก้ซ้ำไปเรื่อย ๆ เดือนสิงหาคมได้ราว 8 เท่า พอถึงปลายปี 1609 ก็ได้ราว 20 เท่า"
+   ],
+   "img": "1-telescope.jpg",
+   "cap": "ภาพถ่ายปัจจุบัน: กล้องโทรทรรศน์ของกาลิเลโอ ในพิพิธภัณฑ์กาลิเลโอ ฟลอเรนซ์"
+  },
+  {
+   "h": "ขั้นที่ 2 ส่อง วาด และจด",
+   "t": [
+    "ปลายปี 1609 เขาส่องดวงจันทร์หลายคืนและวาดเงาไว้ เส้นแบ่งมืดกับสว่างไม่เรียบ และมีจุดสว่างโผล่ในส่วนมืด เหมือนยอดเขาที่รับแดดก่อนหุบเขา แปลว่าดวงจันทร์มีภูเขาและหลุม",
+    "คืนวันที่ 7 มกราคม 1610 เขาเห็นจุดสว่างสามจุดเรียงอยู่ข้างดาวพฤหัสบดี คืนต่อ ๆ มาจุดเหล่านั้นย้ายที่ และมีจุดที่สี่โผล่มา",
+    "เขาจึงสรุปว่ามันคือดวงจันทร์สี่ดวงที่โคจรรอบดาวพฤหัสบดี ไม่ใช่รอบโลก"
+   ],
+   "img": "1-sketch.jpg",
+   "cap": "ภาพพิมพ์ดวงจันทร์จากหนังสือ Sidereus Nuncius ค.ศ. 1610 ทำตามภาพที่กาลิเลโอวาดจากกล้อง"
+  },
+  {
+   "h": "ขั้นที่ 3 พิมพ์ให้โลกรู้",
+   "t": [
+    "วันที่ 13 มีนาคม 1610 หนังสือเล่มเล็กชื่อซีเดเรอุส นุนซิอุส (Sidereus Nuncius) หรือ “ผู้ส่งสารจากดวงดาว” พิมพ์ที่เวนิส จำนวนราว 550 เล่ม ห่างจากคืนที่เขาเห็นดวงจันทร์ของดาวพฤหัสบดีเพียงสองเดือนเศษ",
+    "ในเล่มมีภาพดวงจันทร์ และบอกว่ากลุ่มดาวลูกไก่ที่ตาเปล่าเห็น 6 ดวง ส่องกล้องแล้วเห็นกว่า 35 ดวง",
+    "ปีเดียวกันเขาลาออกจากปาดัว ไปทำงานให้ตระกูลเมดิชีที่ฟลอเรนซ์ และเริ่มเห็นดาวศุกร์มีข้างขึ้นข้างแรมครบแบบดวงจันทร์ ซึ่งแสดงว่ามันโคจรรอบดวงอาทิตย์"
+   ],
+   "img": "1-nuncius.jpg",
+   "cap": "หน้าปกหนังสือ Sidereus Nuncius ฉบับพิมพ์ที่เวนิส ค.ศ. 1610"
+  },
+  {
+   "h": "กล้องของเขาทำงานอย่างไร",
+   "t": [
+    "กล้องมีเลนส์สองชิ้น เลนส์นูนด้านหน้ารวมแสงจากของไกล เลนส์เว้าใกล้ตาทำให้แสงกลับมาเกือบขนาน ตาเราจึงเห็นภาพใหญ่ขึ้นและไม่กลับหัว",
+    "กำลังขยายหาได้จากความยาวโฟกัสของเลนส์หน้า หารด้วยของเลนส์ตา กล้องอันหนึ่งในพิพิธภัณฑ์กาลิเลโอมีเลนส์หน้า 980 มิลลิเมตร เลนส์ตา 47.5 มิลลิเมตร จึงขยายได้ราว 21 เท่า",
+    "ข้อเสียคือมองเห็นฟ้าได้แคบมาก ราวครึ่งเดียวของความกว้างดวงจันทร์ เขาจึงต้องค่อย ๆ ส่องทีละส่วน"
+   ],
+   "img": "1-demumw4c.jpg",
+   "cap": "ภาพพิมพ์ปี 1820 จากหนังสือวิชาแสง: เส้นทางของแสงเมื่อสะท้อนและหักเห การหักเหแบบนี้ทำให้เลนส์รวมแสงได้"
+  },
+  {
+   "h": "เพื่อน คู่แข่ง และศาสนจักร",
+   "t": [
+    "เคปเลอร์เขียนหนุนกาลิเลโอตั้งแต่ปี 1610 แต่หลายคนยังไม่เชื่อ เขาเองก็ยังพิสูจน์ไม่ได้ครบ ระบบของทือโก บราเออ (Tycho Brahe) ที่ให้โลกอยู่นิ่งก็อธิบายดาวศุกร์ได้ ส่วนเรื่องน้ำขึ้นน้ำลงที่กาลิเลโอใช้เป็นหลักฐานนั้นผิด",
+    "ปี 1616 ศาสนจักรประกาศว่าความคิดที่ว่าโลกเคลื่อนที่ขัดกับพระคัมภีร์ ระงับหนังสือของโคเปอร์นิคัสไว้จนกว่าจะแก้ไข และเตือนกาลิเลโอไม่ให้สนับสนุนความคิดนี้",
+    "ปี 1632 เขาพิมพ์หนังสือ “บทสนทนา” (Dialogue) เปรียบเทียบสองระบบ ไม่นานก็ถูกห้ามขาย"
+   ],
+   "img": "1-dialogue.jpg",
+   "cap": "ภาพเปิดเล่มและหน้าปกหนังสือ Dialogo ค.ศ. 1632 ในภาพคืออริสโตเติล ปโตเลมี และโคเปอร์นิคัส"
+  },
+  {
+   "h": "การพิจารณาคดี ปี 1633",
+   "t": [
+    "กาลิเลโอวัย 69 ปีถูกเรียกไปกรุงโรม วันที่ 22 มิถุนายน 1633 ศาลศาสนาตัดสินว่าเขา “ต้องสงสัยอย่างหนักว่านอกรีต” เขาต้องคุกเข่ากล่าวถอนความคิดเรื่องโลกเคลื่อนที่ โทษจำคุกเปลี่ยนเป็นกักบริเวณ",
+    "เล่ากันว่าเขาพึมพำว่า “ถึงอย่างไรมันก็ยังหมุน” แต่นักประวัติศาสตร์ไม่คิดว่าจริง เพราะเรื่องนี้เพิ่งปรากฏในหนังสือปี 1757",
+    "เขาอยู่ในบ้านที่อาร์เชตรีใกล้ฟลอเรนซ์จนตาบอด แต่ยังเขียนงานสำคัญเรื่องการเคลื่อนที่ พิมพ์ที่ฮอลแลนด์ในปี 1638 และเสียชีวิตวันที่ 8 มกราคม 1642"
+   ],
+   "img": "1-trial.jpg",
+   "cap": "ภาพเขียนโดยโรแบร์-เฟลอรี ค.ศ. 1847 กว่า 200 ปีหลังเหตุการณ์ จึงเป็นภาพจากจินตนาการ"
+  },
+  {
+   "h": "จากท่อไม้สู่กล้องอวกาศ",
+   "t": [
+    "ปี 1838 เบสเซล (Bessel) วัดได้ว่าดาวดวงหนึ่งดูขยับเล็กน้อยเมื่อโลกโคจรไป นี่คือหลักฐานที่ยุคของกาลิเลโอยังวัดไม่ได้ ปี 1992 สมเด็จพระสันตะปาปาจอห์น ปอลที่ 2 ยอมรับว่านักเทววิทยาในคดีนั้นเข้าใจผิด",
+    "ยานชื่อกาลิเลโอโคจรรอบดาวพฤหัสบดีในปี 1995–2003 และพบหลักฐานว่าใต้น้ำแข็งของดวงจันทร์ยูโรปามีมหาสมุทร",
+    "วันนี้กล้องฮับเบิลและเจมส์ เว็บบ์ (James Webb) ส่องลึกกว่าเดิมมาก แต่วิธีคิดยังเหมือนเดิม คือดู จด และให้คนอื่นตรวจสอบได้"
+   ],
+   "img": "1-webb.jpg",
+   "cap": "ภาพถ่ายจากกล้องอวกาศเจมส์ เว็บบ์ ค.ศ. 2022: แหล่งกำเนิดดาวในเนบิวลากระดูกงูเรือ"
+  },
+  {
+   "h": "เส้นเวลา และสถานีต่อไป",
+   "t": [
+    "1543 หนังสือของโคเปอร์นิคัส • 1564 กาลิเลโอเกิด • 1592 มาสอนที่ปาดัว • 1608 กล้องแรกในเนเธอร์แลนด์ • 1609 สร้างกล้องเอง • 1610 พิมพ์ Sidereus Nuncius • 1616 ถูกเตือน • 1632 พิมพ์ Dialogue • 1633 ถูกตัดสิน • 1642 เสียชีวิต",
+    "1835 หนังสือ Dialogue พ้นจากบัญชีหนังสือต้องห้าม • 1990 กล้องฮับเบิล • 2021 กล้องเจมส์ เว็บบ์",
+    "กาลิเลโอแสดงว่าฟ้าเป็นอย่างไร แต่ยังตอบไม่ได้ว่าอะไรดึงดาวให้โคจร คำตอบรออยู่ที่เคมบริดจ์ ปี 1687 กับไอแซก นิวตัน"
+   ],
+   "img": "1-moons.jpg",
+   "cap": "ภาพถ่ายจากยานอวกาศ: ดวงจันทร์สี่ดวงที่กาลิเลโอพบ จากซ้าย ไอโอ ยูโรปา แกนีมีด และคัลลิสโต"
+  }
+ ],
+ "sources": [
+  {
+   "t": "Museo Galileo: กล้องของกาลิเลโอ (Inv. 2428)",
+   "u": "https://imss.fi.it/news/cielimedicei/01/estrumento3.html"
+  },
+  {
+   "t": "Museo Galileo: กล้องของกาลิเลโอ (Inv. 2427)",
+   "u": "https://catalogue.museogalileo.it/object/GalileosTelescope.html"
+  },
+  {
+   "t": "มหาวิทยาลัยเซนต์แอนดรูวส์ (MacTutor): Galileo Galilei",
+   "u": "https://mathshistory.st-andrews.ac.uk/Biographies/Galileo/"
+  },
+  {
+   "t": "PBS NOVA: ชีวิตของกาลิเลโอ",
+   "u": "https://www.pbs.org/wgbh/nova/galileo/life.html"
+  },
+  {
+   "t": "หอสมุดรัฐสภาสหรัฐฯ: Galileo and the Telescope",
+   "u": "https://www.loc.gov/collections/finding-our-place-in-the-cosmos-with-carl-sagan/articles-and-essays/modeling-the-cosmos/galileo-and-the-telescope/"
+  },
+  {
+   "t": "สมาคมมักซ์พลังค์: An organ pipe as a telescope",
+   "u": "https://www.mpg.de/7913340/galileo-galilei-telescope"
+  },
+  {
+   "t": "มหาวิทยาลัยออกซฟอร์ด (Cabinet): Sidereus Nuncius",
+   "u": "https://www.cabinet.ox.ac.uk/node/6002"
+  },
+  {
+   "t": "มหาวิทยาลัยโอไฮโอสเตต (Origins): คำสั่งห้ามปี 1616",
+   "u": "https://origins.osu.edu/milestones/february-2016-400-years-ago-catholic-church-prohibited-copernicanism"
+  },
+  {
+   "t": "Scientific American: And Yet It Moves",
+   "u": "https://www.scientificamerican.com/blog/observations/did-galileo-truly-say-and-yet-it-moves-a-modern-detective-story/"
+  },
+  {
+   "t": "Wikipedia: Galileo affair",
+   "u": "https://en.wikipedia.org/wiki/Galileo_affair"
+  },
+  {
+   "t": "Wikipedia: Nicolaus Copernicus",
+   "u": "https://en.wikipedia.org/wiki/Nicolaus_Copernicus"
+  },
+  {
+   "t": "MacTutor: Friedrich Bessel",
+   "u": "https://mathshistory.st-andrews.ac.uk/Biographies/Bessel/"
+  },
+  {
+   "t": "ESA: ประวัติการสำรวจดาวพฤหัสบดี",
+   "u": "https://www.esa.int/Science_Exploration/Space_Science/Juice/A_history_of_Jupiter_exploration_the_journey_to_Juice"
+  },
+  {
+   "t": "NASA: Webb Mission Timeline",
+   "u": "https://science.nasa.gov/mission/webb/webb-mission-timeline/"
+  }
+ ],
+ "photos": [
+  {
+   "f": "1-portrait.jpg",
+   "title": "Justus Sustermans - Portrait of Galileo Galilei, 1636",
+   "by": "Justus Sustermans",
+   "lic": "Public domain",
+   "u": "https://commons.wikimedia.org/wiki/File:Justus_Sustermans_-_Portrait_of_Galileo_Galilei%2C_1636.jpg"
+  },
+  {
+   "f": "1-bo.jpg",
+   "title": "Cortile Antico di Palazzo del Bo - Padova",
+   "by": "Memi26",
+   "lic": "CC BY-SA 4.0",
+   "u": "https://commons.wikimedia.org/wiki/File:Cortile_Antico_di_Palazzo_del_Bo_-_Padova.JPG"
+  },
+  {
+   "f": "1-ptolemy.jpg",
+   "title": "Cellarius ptolemaic system",
+   "by": "Jan van Loon",
+   "lic": "Public domain",
+   "u": "https://commons.wikimedia.org/wiki/File:Cellarius_ptolemaic_system.jpg"
+  },
+  {
+   "f": "1-helio.jpg",
+   "title": "De Revolutionibus manuscript p9b",
+   "by": "Nicolaus Copernicus",
+   "lic": "Public domain",
+   "u": "https://commons.wikimedia.org/wiki/File:De_Revolutionibus_manuscript_p9b.jpg"
+  },
+  {
+   "f": "1-telescope.jpg",
+   "title": "Τηλεσκόπια Γαλιλαίου 0623",
+   "by": "C messier",
+   "lic": "CC BY 4.0",
+   "u": "https://commons.wikimedia.org/wiki/File:%CE%A4%CE%B7%CE%BB%CE%B5%CF%83%CE%BA%CF%8C%CF%80%CE%B9%CE%B1_%CE%93%CE%B1%CE%BB%CE%B9%CE%BB%CE%B1%CE%AF%CE%BF%CF%85_0623.jpg"
+  },
+  {
+   "f": "1-sketch.jpg",
+   "title": "Galileo's sketches of the moon",
+   "by": "Galileo Galilei",
+   "lic": "Public domain",
+   "u": "https://commons.wikimedia.org/wiki/File:Galileo%27s_sketches_of_the_moon.png"
+  },
+  {
+   "f": "1-nuncius.jpg",
+   "title": "Sidereus Nuncius 1610.Galileo",
+   "by": "Galileo Galilei",
+   "lic": "Public domain",
+   "u": "https://commons.wikimedia.org/wiki/File:Sidereus_Nuncius_1610.Galileo.jpg"
+  },
+  {
+   "f": "1-dialogue.jpg",
+   "title": "Galileos Dialogue Title Page",
+   "by": "Giovanni Battista Landini",
+   "lic": "Public domain",
+   "u": "https://commons.wikimedia.org/wiki/File:Galileos_Dialogue_Title_Page.png"
+  },
+  {
+   "f": "1-trial.jpg",
+   "title": "Galileo before the Holy Office",
+   "by": "Joseph-Nicolas Robert-Fleury",
+   "lic": "Public domain",
+   "u": "https://commons.wikimedia.org/wiki/File:Galileo_before_the_Holy_Office.jpg"
+  },
+  {
+   "f": "1-webb.jpg",
+   "title": "NASA’s Webb Reveals Cosmic Cliffs, Glittering Landscape of Star Birth",
+   "by": "NASA, ESA, CSA, STScI",
+   "lic": "Public domain",
+   "u": "https://commons.wikimedia.org/wiki/File:NASA%E2%80%99s_Webb_Reveals_Cosmic_Cliffs%2C_Glittering_Landscape_of_Star_Birth.jpg"
+  },
+  {
+   "f": "1-moons.jpg",
+   "title": "The Galilean satellites (the four largest moons of Jupiter)",
+   "by": "NASA/JPL/DLR",
+   "lic": "Public domain",
+   "u": "https://commons.wikimedia.org/wiki/File:The_Galilean_satellites_%28the_four_largest_moons_of_Jupiter%29.tif"
+  },
+  {
+   "f": "1-jmqww97w.jpg",
+   "title": "Astronomy: Galileo, after using the telescope on the bell-tower of St Mark's Square, Venice, demonstrates his findings to the Doge, 1609. En",
+   "by": "Jacques Philippe Le bas (Wellcome Collection)",
+   "lic": "Public domain",
+   "u": "https://wellcomecollection.org/works/rfcvbyc9"
+  },
+  {
+   "f": "1-demumw4c.jpg",
+   "title": "Optics: diagrams of reflection and refraction of light. Coloured engraving by R. & E. Williamson, 1820.",
+   "by": "R & E Williamson. (Wellcome Collection)",
+   "lic": "Public domain",
+   "u": "https://wellcomecollection.org/works/qyrdwgfw"
+  }
+ ]
+}

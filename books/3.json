@@ -1,0 +1,324 @@
+{
+ "title": "เจมส์ วัตต์กับเครื่องจักรไอน้ำ",
+ "pages": [
+  {
+   "h": "เจมส์ วัตต์คือใคร",
+   "img": "3-watt.jpg",
+   "cap": "ภาพวาดสีน้ำมันของเจมส์ วัตต์ โดย Carl Frederik von Breda",
+   "t": [
+    "เจมส์ วัตต์ (James Watt) เป็นช่างทำเครื่องมือและวิศวกรชาวสกอตแลนด์ เกิดวันที่ 19 มกราคม 1736 และเสียชีวิตวันที่ 25 สิงหาคม 1819 อายุ 83 ปี",
+    "หลายคนเข้าใจว่าเขาเป็นคนประดิษฐ์เครื่องจักรไอน้ำเครื่องแรก แต่ไม่ใช่ เครื่องของโทมัส นิวโคเมน (Thomas Newcomen) สูบน้ำออกจากเหมืองมาตั้งแต่ปี 1712 ก่อนวัตต์เกิดเสียอีก เรื่องที่ว่าเด็กชายวัตต์คิดเครื่องจักรขึ้นมาจากการนั่งมองกาน้ำเดือด จึงเป็นเพียงเรื่องเล่า",
+    "สิ่งที่วัตต์ทำได้จริงคือ หาให้เจอว่าเครื่องเดิมเปลืองเพราะอะไร แล้วแก้ให้ตรงจุด"
+   ]
+  },
+  {
+   "h": "จากเมืองท่ากรีน็อกถึงกลาสโกว์",
+   "t": [
+    "วัตต์เกิดที่เมืองท่ากรีน็อก (Greenock) พ่อเป็นพ่อค้า ตอนเด็กแม่สอนหนังสือให้ที่บ้าน ต่อมาจึงไปโรงเรียน เขาเก่งคณิตศาสตร์",
+    "ปี 1755 เขาไปฝึกทำเครื่องมือวัดที่ลอนดอนราวหนึ่งปี แล้วกลับมาที่กลาสโกว์ (Glasgow) มหาวิทยาลัยกลาสโกว์ให้ที่เปิดร้านซ่อมและทำเครื่องมือในมหาวิทยาลัย ที่นั่นเขาได้รู้จักนักวิทยาศาสตร์หลายคน",
+    "เขาแต่งงานกับมาร์กาเร็ต มิลเลอร์ ในปี 1764 แต่เธอเสียชีวิตในปี 1773 วัตต์แต่งงานอีกครั้งในปี 1776 กับแอนน์ แม็กเกรเกอร์"
+   ],
+   "img": "3-qc4jr6fs.jpg",
+   "cap": "เมืองกรีน็อก บ้านเกิดของวัตต์ ในภาพพิมพ์ปี 1869 อาคารนี้คือโรงพยาบาลที่สร้างหลังสมัยของเขา"
+  },
+  {
+   "h": "โลกก่อนหน้านั้น: เหมืองที่น้ำท่วม",
+   "t": [
+    "คนอังกฤษใช้ถ่านหินมากขึ้นเรื่อย ๆ เหมืองจึงต้องขุดลึกลง ยิ่งลึก น้ำใต้ดินก็ยิ่งไหลเข้ามา ถ้าสูบออกไม่ทันก็ขุดต่อไม่ได้",
+    "เครื่องของนิวโคเมนช่วยสูบน้ำได้ แต่กินถ่านหินมาก เหมืองถ่านหินพอรับไหวเพราะมีเชื้อเพลิงอยู่ตรงหน้า ส่วนที่ซึ่งถ่านหินแพง เช่น เหมืองดีบุกและทองแดงในคอร์นวอลล์ (Cornwall) ค่าเชื้อเพลิงเป็นภาระหนัก",
+    "โรงงานส่วนใหญ่ยังใช้แรงน้ำ แรงลม แรงม้า และแรงคน โรงงานที่ใช้กังหันน้ำต้องตั้งริมน้ำ พอหน้าแล้งน้ำน้อย เครื่องก็หยุด"
+   ],
+   "img": "3-chsayw3j.jpg",
+   "cap": "ภาพพิมพ์ปี 1747: เครื่องจักรไอน้ำของนิวโคเมน คานใหญ่ด้านบนโยกปั๊มสูบน้ำ"
+  },
+  {
+   "h": "แบบจำลองที่ทำงานไม่ดี",
+   "t": [
+    "ฤดูหนาวปี 1763–1764 มหาวิทยาลัยให้วัตต์ซ่อมแบบจำลองเครื่องนิวโคเมน เขาซ่อมจนเดินได้ แต่มันทำงานได้ไม่กี่จังหวะก็หมดไอน้ำ",
+    "แทนที่จะปล่อยผ่าน วัตต์ลงมือวัดและทดลองว่าไอน้ำหายไปไหน เขาพบว่าความร้อนราวสามในสี่ถูกใช้ไปกับการอุ่นกระบอกสูบให้ร้อนใหม่ทุกจังหวะ",
+    "สาเหตุคือเครื่องเดิมฉีดน้ำเย็นเข้าไปในกระบอกสูบเพื่อให้ไอน้ำกลายเป็นน้ำ กระบอกสูบจึงร้อนแล้วเย็นสลับกันตลอดเวลา เหมือนต้มน้ำในหม้อที่ถูกราดน้ำเย็นทุกนาที"
+   ],
+   "img": "3-aany93ph.jpg",
+   "cap": "ภาพพิมพ์จากภาพเขียนของเจมส์ เอกฟอร์ด ลอเดอร์ (คริสต์ศตวรรษที่ 19): วัตต์กับแบบจำลองเครื่องจักร วาดจากจินตนาการหลังสมัยของวัตต์"
+  },
+  {
+   "h": "ความคิดในวันเดินเล่น ปี 1765",
+   "t": [
+    "วัตต์เล่าไว้ในวัยชราว่า วันหนึ่งในฤดูใบไม้ผลิปี 1765 เขาเดินเล่นที่กลาสโกว์กรีน (Glasgow Green) แล้วคำตอบก็ผุดขึ้นมา: ให้ไอน้ำไหลออกไปกลายเป็นน้ำใน “อีกถังหนึ่ง” ที่เย็นอยู่เสมอ กระบอกสูบจะได้ร้อนอยู่ตลอด",
+    "ถังนั้นเรียกว่า ตัวควบแน่นแยก (separate condenser) ความคิดนี้ฟังดูง่าย แต่เปลี่ยนทุกอย่าง",
+    "เรื่องนี้วัตต์เล่าเองหลังเหตุการณ์กว่า 40 ปี รายละเอียดอาจคลาดเคลื่อนได้ แต่ที่แน่ ๆ คำตอบไม่ได้มาจากโชค เขาทดลองกับปัญหานี้มานานแล้ว"
+   ],
+   "img": "3-ttzmghmq.jpg",
+   "cap": "ภาพพิมพ์ของวัตต์ในท่าครุ่นคิด ทำตามภาพเขียนของฟอน เบรดา ปี 1792"
+  },
+  {
+   "h": "จากความคิดสู่ของจริงใช้เวลา 11 ปี",
+   "img": "3-condenser.jpg",
+   "cap": "ภาพถ่ายปัจจุบัน: ตัวควบแน่นรุ่นทดลองของวัตต์",
+   "t": [
+    "แบบจำลองเล็ก ๆ ใช้ได้ผล แต่เครื่องขนาดจริงยากกว่ามาก ลูกสูบต้องแนบกับกระบอกสูบพอดี ไม่อย่างนั้นไอน้ำจะรั่ว และช่างสมัยนั้นยังทำกระบอกเหล็กใหญ่ให้กลมเรียบไม่ได้",
+    "จอห์น โรบัก (John Roebuck) เจ้าของกิจการเหล็ก ช่วยออกทุน วัตต์สร้างเครื่องทดลองที่คินนีล (Kinneil) และได้สิทธิบัตรเลขที่ 913 เมื่อเดือนมกราคม 1769",
+    "แล้วโรบักก็ล้มละลาย ส่วนวัตต์ต้องทำงานสำรวจคลองเลี้ยงครอบครัวอยู่หลายปี เครื่องจักรจึงแทบไม่คืบหน้า"
+   ]
+  },
+  {
+   "h": "โบลตันกับโรงงานโซโห",
+   "t": [
+    "แมทธิว โบลตัน (Matthew Boulton) เจ้าของโรงงานโซโห (Soho Manufactory) รับสิทธิ์ของโรบักมาในปี 1773 ปีต่อมาวัตต์ย้ายมาเบอร์มิงแฮม ปี 1775 รัฐสภาต่ออายุสิทธิบัตรไปถึงปี 1800 และทั้งสองก็เป็นหุ้นส่วนกัน",
+    "โบลตันมีเงิน มีช่างฝีมือ และค้าขายเก่ง ส่วนจอห์น วิลคินสัน (John Wilkinson) มีวิธีคว้านกระบอกเหล็กได้กลมแม่นยำ ปัญหาไอน้ำรั่วจึงลดลง",
+    "ต้นปี 1776 เครื่องขนาดจริงเริ่มทำงาน เครื่องหนึ่งเป่าลมในโรงเหล็กของวิลคินสัน อีกเครื่องสูบน้ำที่เหมืองบลูมฟิลด์ (Bloomfield) หนังสือพิมพ์ปีนั้นรายงานว่า ใช้เชื้อเพลิงเพียงราวหนึ่งในสี่ของเครื่องทั่วไป"
+   ],
+   "img": "3-td8azvmg.jpg",
+   "cap": "ภาพพิมพ์เก่าของโรงงานโซโหใกล้เบอร์มิงแฮม ของแมทธิว โบลตัน"
+  },
+  {
+   "h": "เครื่องจักรทำงานอย่างไร ทีละขั้น",
+   "t": [
+    "1. เผาถ่านหินต้มน้ำในหม้อน้ำจนเป็นไอ  2. ไอน้ำเข้าไปในกระบอกสูบเหนือลูกสูบ  3. เปิดลิ้นให้ไอน้ำใต้ลูกสูบไหลไปยังตัวควบแน่นที่เย็น",
+    "4. ไอน้ำกลายเป็นน้ำซึ่งเล็กลงมาก จึงเกิดที่ว่างเกือบไม่มีความดัน ไอน้ำด้านบนก็ดันลูกสูบลง  5. ลูกสูบดึงคานใหญ่ข้างหนึ่งลง อีกข้างยกก้านสูบน้ำขึ้น  6. เปิดลิ้นให้ความดันสองด้านเท่ากัน น้ำหนักก้านสูบน้ำดึงลูกสูบกลับขึ้น แล้วเริ่มใหม่",
+    "หัวใจคือ กระบอกสูบร้อนอยู่เสมอ ตัวควบแน่นเย็นอยู่เสมอ จึงไม่ต้องเสียถ่านหินอุ่นของเดิมซ้ำ ๆ"
+   ],
+   "img": "3-qx2cgbgm.jpg",
+   "cap": "ภาพผ่าเครื่องจักรของโบลตันและวัตต์ที่โรงสูบน้ำในลอนดอน พิมพ์ปี 1842 มองหากระบอกสูบทางซ้ายและคานใหญ่ด้านบน"
+  },
+  {
+   "h": "ทำให้เครื่องจักรหมุนได้",
+   "img": "3-sun.jpg",
+   "cap": "ภาพถ่ายปัจจุบัน: เฟืองดวงอาทิตย์กับดาวเคราะห์ของเครื่องโบลตันและวัตต์ พิพิธภัณฑ์วิทยาศาสตร์ ลอนดอน",
+   "t": [
+    "เครื่องรุ่นแรกขยับแค่ขึ้นลง เหมาะกับการสูบน้ำ แต่โรงงานต้องการแรงหมุน ตอนนั้นคนอื่นมีสิทธิบัตรข้อเหวี่ยงอยู่แล้ว ปี 1781 วัตต์จึงจดสิทธิบัตรเฟืองดวงอาทิตย์กับดาวเคราะห์ (sun and planet gear) ซึ่งเชื่อกันว่าวิลเลียม เมอร์ด็อก (William Murdoch) ลูกจ้างของเขาเป็นคนคิด",
+    "ต่อมาเขาให้ไอน้ำดันลูกสูบทั้งสองด้าน (1782) ทำก้านต่อที่ช่วยให้ลูกสูบวิ่งตรง (1784) และใช้ลูกตุ้มเหวี่ยงคุมความเร็ว (1788)",
+    "เวลาขายเครื่อง ลูกค้าอยากรู้ว่าแทนม้าได้กี่ตัว วัตต์จึงกำหนดว่า 1 แรงม้า คือยกของหนัก 33,000 ปอนด์ขึ้น 1 ฟุตใน 1 นาที"
+   ]
+  },
+  {
+   "h": "คนช่วย คนค้าน และคดีในศาล",
+   "img": "3-boulton.jpg",
+   "cap": "ภาพวาดสีน้ำมันของแมทธิว โบลตัน โดย Carl Frederik von Breda",
+   "t": [
+    "วัตต์ไม่ได้ทำสำเร็จคนเดียว นอกจากโบลตัน วิลคินสัน และเมอร์ด็อก ยังมีช่างอีกมากที่หล่อ ประกอบ และดูแลเครื่อง ชื่อของพวกเขามักไม่มีใครจำ",
+    "ช่วงแรกบริษัทคิดเงินจากลูกค้าหนึ่งในสามของค่าถ่านหินที่ประหยัดได้ เจ้าของเหมืองในคอร์นวอลล์หลายคนไม่พอใจ บางคนใช้เครื่องที่ละเมิดสิทธิบัตร จนต้องสู้กันในศาล ปี 1799 ศาลตัดสินให้สิทธิบัตรของวัตต์มีผล",
+    "นักประวัติศาสตร์ยังเถียงกันว่า สิทธิบัตรที่ยาวถึงปี 1800 ช่วยให้วัตต์มีทุนพัฒนา หรือทำให้คนอื่นพัฒนาเครื่องจักรได้ช้าลง"
+   ]
+  },
+  {
+   "h": "สิ่งที่เปลี่ยนไปทันที",
+   "t": [
+    "เหมืองขุดได้ลึกขึ้นด้วยค่าถ่านหินที่ถูกลง เครื่องสเมธิก (Smethwick) ปี 1779 สูบน้ำกลับขึ้นประตูน้ำของคลองให้เรือใช้ และทำงานนานถึงปี 1891",
+    "พอเครื่องหมุนได้ โรงเบียร์ก็ใช้แทนม้า โรงงานปั่นฝ้ายแห่งหนึ่งในนอตทิงแฮมเชอร์เริ่มใช้ปี 1785 โรงงานจึงไม่ต้องตั้งริมน้ำอีก และย้ายเข้าเมืองที่มีคนกับถ่านหินได้",
+    "แต่ไม่ได้เปลี่ยนในวันเดียว ถึงปี 1800 อังกฤษมีเครื่องจักรไอน้ำราว 2,500 เครื่อง เป็นของโบลตันและวัตต์เกือบ 500 เครื่อง โรงงานจำนวนมากยังใช้แรงน้ำอยู่"
+   ],
+   "img": "3-dbp92vwj.jpg",
+   "cap": "ภาพล้อปี 1791: ผู้คนเต้นฉลองที่โรงโม่แป้งอัลเบียนในลอนดอนถูกไฟไหม้ โรงโม่นี้ใช้เครื่องจักรไอน้ำของวัตต์ และเจ้าของโรงโม่รายเล็กกลัวว่าจะแข่งไม่ได้"
+  },
+  {
+   "h": "เงาของอาณานิคมและทาส",
+   "t": [
+    "ความมั่งคั่งของอังกฤษยุคนั้นส่วนหนึ่งมาจากอาณานิคมและแรงงานทาส นักประวัติศาสตร์ค้นเอกสารของครอบครัววัตต์แล้วพบว่า พ่อของเขาเกี่ยวข้องกับการค้าทาส และตัววัตต์เองเกี่ยวข้องกับการส่งเด็กชายผิวดำชื่อเฟรเดอริก (Frederick) ในสกอตแลนด์เมื่อปี 1762",
+    "ปี 1791 วัตต์เขียนจดหมายว่าหวังให้ระบบทาสค่อย ๆ หมดไป แต่บริษัทก็ยังขายเครื่องจักรสำหรับโรงหีบอ้อยในแคริบเบียน ที่ซึ่งใช้แรงงานทาส รวมแล้วเกือบ 200 เครื่อง",
+    "เอริก วิลเลียมส์ (Eric Williams) เขียนในปี 1944 ว่ากำไรจากระบบทาสช่วยออกทุนให้เครื่องของวัตต์ด้วย เรื่องสัดส่วนของเงินนี้ยังถกเถียงกันอยู่ เราชื่นชมสิ่งประดิษฐ์ได้ พร้อมกับเล่าความจริงด้านนี้ด้วย"
+   ],
+   "img": "3-eqk8ahx9.jpg",
+   "cap": "ภาพพิมพ์ราวปี 1841: การประชุมเพื่อเลิกการค้าทาส ที่เอ็กซิเตอร์ฮอลล์ กรุงลอนดอน"
+  },
+  {
+   "h": "จากปี 1776 ถึงโรงไฟฟ้าวันนี้",
+   "t": [
+    "ทุกวันนี้ไอน้ำยังทำงานให้เราอยู่ โรงไฟฟ้าถ่านหิน นิวเคลียร์ และก๊าซหลายแห่ง ใช้ความร้อนต้มน้ำ แล้วให้ไอน้ำหมุนกังหันผลิตไฟฟ้า หลายแห่งยังมีเครื่องควบแน่นแยกจากกังหัน ตามหลักเดียวกับของวัตต์ หน่วยกำลังไฟฟ้า “วัตต์” บนหลอดไฟก็ตั้งตามชื่อเขา",
+    "แต่การเผาถ่านหิน น้ำมัน และก๊าซ ทำให้คาร์บอนไดออกไซด์ในอากาศเพิ่มจากราว 280 ส่วนในล้านส่วน เป็น 423.9 ในปี 2024 โลกจึงร้อนขึ้น",
+    "วันที่ 30 กันยายน 2024 สหราชอาณาจักรปิดโรงไฟฟ้าถ่านหินแห่งสุดท้ายของประเทศ โจทย์ของยุคเราคือหาพลังงานที่สะอาดกว่า"
+   ],
+   "img": "3-fr84z6ps.jpg",
+   "cap": "ภาพการ์ตูนจากนิตยสารพันช์ (Punch) ปี 1881 วาดฝันถึงโลกที่ใช้ไฟฟ้า มีเครื่องกำเนิดไฟฟ้าอยู่บนรถเทียมม้ามีปีก"
+  },
+  {
+   "h": "สถานีต่อไป: เมื่อไอน้ำขึ้นราง",
+   "t": [
+    "เครื่องของวัตต์ใหญ่และหนักเท่าบ้าน จึงต้องตั้งอยู่กับที่ วัตต์ใช้ไอน้ำความดันต่ำ และไม่ไว้ใจไอน้ำความดันสูงเพราะกลัวหม้อน้ำระเบิด",
+    "เมื่อสิทธิบัตรหมดอายุในปี 1800 คนรุ่นใหม่อย่างริชาร์ด เทรวิทิก (Richard Trevithick) หันมาใช้ไอน้ำความดันสูง เครื่องจึงเล็กลงแต่มีแรงมาก พอที่จะวางบนล้อได้ เขาให้รถจักรไอน้ำวิ่งบนรางในปี 1804",
+    "สถานีต่อไปคือดาร์ลิงตัน (Darlington) ปี 1825 ที่นั่นจอร์จ สตีเฟนสัน จะพารถไฟไอน้ำออกวิ่งต่อหน้าผู้คน"
+   ],
+   "img": "4-locomotion.jpg",
+   "cap": "ภาพถ่าย: รถจักร Locomotion No. 1 ของสถานีหน้า ไอน้ำที่เคยอยู่กับที่ ขึ้นมาอยู่บนรางแล้ว"
+  },
+  {
+   "h": "เส้นเวลา",
+   "t": [
+    "1712 เครื่องของนิวโคเมน • 1736 วัตต์เกิด • 1755 ฝึกงานที่ลอนดอน • 1763–1764 ซ่อมแบบจำลอง • 1765 คิดตัวควบแน่นแยก • 1769 ได้สิทธิบัตร • 1774 ย้ายมาเบอร์มิงแฮม • 1775 เป็นหุ้นส่วนกับโบลตัน",
+    "1776 เครื่องขนาดจริงเริ่มทำงาน • 1781 เฟืองดวงอาทิตย์กับดาวเคราะห์ • 1782 เครื่องที่ไอน้ำดันสองด้าน • 1788 ใช้ลูกตุ้มเหวี่ยงคุมความเร็ว • 1800 สิทธิบัตรหมดอายุ • 1819 วัตต์เสียชีวิต",
+    "1882 โรงไฟฟ้าถ่านหินในลอนดอน • 1889 ตั้งชื่อหน่วย “วัตต์” • 1960 วัตต์เป็นหน่วยสากล • 2024 สหราชอาณาจักรเลิกใช้ถ่านหินผลิตไฟฟ้า"
+   ],
+   "img": "3-gfkzhwye.jpg",
+   "cap": "ภาพพิมพ์อนุสาวรีย์เจมส์ วัตต์ ผลงานของอเล็กซานเดอร์ มันโร ที่เบอร์มิงแฮม"
+  }
+ ],
+ "sources": [
+  {
+   "t": "Oxford DNB (University of St Andrews): Watt, James",
+   "u": "https://mathshistory.st-andrews.ac.uk/DNB/Watt.html"
+  },
+  {
+   "t": "Wikipedia: James Watt",
+   "u": "https://en.wikipedia.org/wiki/James_Watt"
+  },
+  {
+   "t": "Science Museum Group: Rotative Steam Engine by Boulton and Watt, 1788",
+   "u": "https://collection.sciencemuseumgroup.org.uk/objects/co50948/rotative-steam-engine-by-boulton-and-watt-1788"
+  },
+  {
+   "t": "Birmingham Museums: Smethwick Engine, 1779",
+   "u": "https://www.birminghammuseums.org.uk/objects/smethwick-engine-1779"
+  },
+  {
+   "t": "Grace's Guide: Bloomfield Colliery (ข่าวปี 1776)",
+   "u": "https://www.gracesguide.co.uk/Bloomfield_Colliery"
+  },
+  {
+   "t": "Grace's Guide: Lives of Boulton and Watt, Chapter 12",
+   "u": "https://gracesguide.co.uk/Lives_of_Boulton_and_Watt_by_Samuel_Smiles:_Chapter_12"
+  },
+  {
+   "t": "National Library of Scotland: James Watt",
+   "u": "https://digital.nls.uk/scientists/biographies/james-watt/discoveries.html"
+  },
+  {
+   "t": "World History Encyclopedia: Watt Steam Engine",
+   "u": "https://www.worldhistory.org/Watt_Steam_Engine"
+  },
+  {
+   "t": "History Workshop: James Watt and Slavery in Scotland",
+   "u": "https://www.historyworkshop.org.uk/slavery/james-watt-and-slavery-in-scotland/"
+  },
+  {
+   "t": "Library of Birmingham: Slavery in the Archives of Soho",
+   "u": "https://calmview.birmingham.gov.uk/CalmView/app_themes/customer/images/bah-source-Slavery%20in%20Archives%20of%20Soho.pdf"
+  },
+  {
+   "t": "Science Museum Group Journal: Life and legend of James Watt",
+   "u": "https://journal.sciencemuseum.ac.uk/article/life-and-legend-of-james-watt/"
+  },
+  {
+   "t": "U.S. EIA: How electricity is generated",
+   "u": "https://www.eia.gov/energyexplained/electricity/how-electricity-is-generated.php"
+  },
+  {
+   "t": "WMO: Carbon dioxide levels 2024",
+   "u": "https://wmo.int/news/media-centre/carbon-dioxide-levels-increase-record-amount-new-highs-2024"
+  },
+  {
+   "t": "NOAA Climate.gov: Atmospheric carbon dioxide",
+   "u": "https://www.climate.gov/news-features/understanding-climate/climate-change-atmospheric-carbon-dioxide"
+  },
+  {
+   "t": "PBS/AP: Britain's last coal-fired plant closes",
+   "u": "https://www.pbs.org/newshour/world/britains-last-coal-fired-electricity-plant-closes-ending-142-years-of-coal-power-in-the-uk"
+  }
+ ],
+ "photos": [
+  {
+   "f": "3-watt.jpg",
+   "title": "Watt James von Breda",
+   "by": "Carl Frederik von Breda",
+   "lic": "Public domain",
+   "u": "https://commons.wikimedia.org/wiki/File:Watt_James_von_Breda.jpg"
+  },
+  {
+   "f": "3-condenser.jpg",
+   "title": "Watts First Condenser",
+   "by": "Dr. Mirko Junge",
+   "lic": "CC BY 3.0",
+   "u": "https://commons.wikimedia.org/wiki/File:Watts_First_Condenser.jpg"
+  },
+  {
+   "f": "3-sun.jpg",
+   "title": "Boulton and Watt sun and planet gear",
+   "by": "Andy Dingley",
+   "lic": "CC BY-SA 3.0",
+   "u": "https://commons.wikimedia.org/wiki/File:Boulton_and_Watt_sun_and_planet_gear.jpg"
+  },
+  {
+   "f": "3-boulton.jpg",
+   "title": "Matthew Boulton - Carl Frederik von Breda",
+   "by": "Carl Frederik von Breda",
+   "lic": "Public domain",
+   "u": "https://commons.wikimedia.org/wiki/File:Matthew_Boulton_-_Carl_Frederik_von_Breda.jpg"
+  },
+  {
+   "f": "3-qc4jr6fs.jpg",
+   "title": "New Hospital and Infirmary, Greenock, Renfrew, Scotland. Coloured wood engraving, 1869.",
+   "by": "ไม่ทราบชื่อผู้ทำ (Wellcome Collection)",
+   "lic": "Public domain",
+   "u": "https://wellcomecollection.org/works/bjmrt66c"
+  },
+  {
+   "f": "3-chsayw3j.jpg",
+   "title": "Engineering: a Newcomen steam-engine. Engraving, 174-.",
+   "by": "ไม่ทราบชื่อผู้ทำ (Wellcome Collection)",
+   "lic": "Public domain",
+   "u": "https://wellcomecollection.org/works/gwv62367"
+  },
+  {
+   "f": "3-aany93ph.jpg",
+   "title": "James Watt. Etching by J. Scott, 1869, after J. E. Lauder.",
+   "by": "James Eckford Lauder, Scott, James, 1809?-1858 (Wellcome Collection)",
+   "lic": "Public domain",
+   "u": "https://wellcomecollection.org/works/z7zned69"
+  },
+  {
+   "f": "3-ttzmghmq.jpg",
+   "title": "James Watt. Engraving after C. F. von Breda, 1792.",
+   "by": "Carl Frederik von Breda (Wellcome Collection)",
+   "lic": "Public domain",
+   "u": "https://wellcomecollection.org/works/by5hhbyq"
+  },
+  {
+   "f": "3-td8azvmg.jpg",
+   "title": "The Soho Manufactory, Birmingham. Etching.",
+   "by": "ไม่ทราบชื่อผู้ทำ (Wellcome Collection)",
+   "lic": "Public domain",
+   "u": "https://wellcomecollection.org/works/scuv6wt8"
+  },
+  {
+   "f": "3-qx2cgbgm.jpg",
+   "title": "Longitudinal section of the Boulton & Watt engine erected at the East London Water Works, Old Ford / Thomas Wicksteed ; G. Gladwin.",
+   "by": "Wicksteed, Thomas, Gladwin, George (Wellcome Collection)",
+   "lic": "Public domain",
+   "u": "https://wellcomecollection.org/works/y5k3gduv"
+  },
+  {
+   "f": "3-dbp92vwj.jpg",
+   "title": "Three men dance in the street as a crowd gathers on Blackfriars Bridge, London, to celebrate the destruction by fire of Albion Mills. Etchin",
+   "by": "Samuel Collings, Barlow, Inigo (Wellcome Collection)",
+   "lic": "Public domain",
+   "u": "https://wellcomecollection.org/works/u2cq4nda"
+  },
+  {
+   "f": "3-eqk8ahx9.jpg",
+   "title": "A meeting at Exeter Hall on the abolition of the slave trade. Engraving by H. Melville after T.H. Shepherd, ca. 1841.",
+   "by": "Thomas Hosmer Shepherd, Melville, Henry, active 1826-1841 (Wellcome Collection)",
+   "lic": "Public domain",
+   "u": "https://wellcomecollection.org/works/zqmuvs93"
+  },
+  {
+   "f": "3-fr84z6ps.jpg",
+   "title": "A large vehicle (Phoebus's cart), on which is an electrical generator, being pulled along by winged horses with light bulbs on their heads: ",
+   "by": "John Tenniel, Joseph Swain (Wellcome Collection)",
+   "lic": "Public domain",
+   "u": "https://wellcomecollection.org/works/uj4yqnjk"
+  },
+  {
+   "f": "4-locomotion.jpg",
+   "title": "Locomotion No. 1.",
+   "by": "Chris55",
+   "lic": "CC BY-SA 3.0",
+   "u": "https://commons.wikimedia.org/wiki/File:Locomotion_No._1..jpg"
+  },
+  {
+   "f": "3-gfkzhwye.jpg",
+   "title": "James Watt. Wood engraving by [M. W.] after A. Munro.",
+   "by": "Munro, Alexander, 1825-1871. (Wellcome Collection)",
+   "lic": "Public domain",
+   "u": "https://wellcomecollection.org/works/hxzwpjb6"
+  }
+ ]
+}

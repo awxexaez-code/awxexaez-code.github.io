@@ -1,0 +1,316 @@
+<!doctype html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>รถไฟข้ามเวลา</title>
+<meta name="description" content="เกมนั่งรถไฟย้อนเวลา ปฏิวัติวิทยาศาสตร์และอุตสาหกรรม">
+<meta property="og:title" content="รถไฟข้ามเวลา (Time Train)">
+<meta property="og:description" content="เกมนั่งรถไฟย้อนเวลา ปฏิวัติวิทยาศาสตร์และอุตสาหกรรม">
+<meta property="og:image" content="https://awxexaez-code.github.io/cover.jpg">
+<meta property="og:url" content="https://awxexaez-code.github.io/">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="claude:search" content="เกม 3 มิติภาษาไทยมุมมองบุคคลที่หนึ่ง นั่งรถไฟข้ามเวลาไปยุคปฏิวัติวิทยาศาสตร์และอุตสาหกรรม บังคับด้วยจอยสติก คุยกับตัวละคร ตอบคำถาม และเปิดสมุดประวัติศาสตร์">
+<link href="https://fonts.googleapis.com/css2?family=Charm:wght@700&family=Dancing+Script:wght@700&family=Sarabun:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);background:#000}
+html,body{height:100%;margin:0;overflow:hidden}
+body{background:#000;color:#fff6e0;font:16px/1.6 Sarabun,sans-serif;position:relative;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none}
+canvas{width:100%;height:100%;display:block;touch-action:none}
+button{font:700 15px Sarabun,sans-serif;background:#f2c14e;color:#231500;border:0;border-radius:8px;padding:9px 15px;margin:6px 6px 0 0}
+.p{position:absolute}
+#hud{top:8px;left:10px;right:10px;display:flex;align-items:flex-start;justify-content:space-between;gap:8px;text-shadow:0 1px 4px #000;font-weight:700;z-index:2}
+#box{left:8px;right:8px;bottom:8px;max-width:640px;max-height:50%;overflow:auto;margin:auto;background:#120c06e6;border:2px solid #c9973f;border-radius:12px;padding:10px 14px}
+#joy{left:24px;bottom:28px;width:120px;height:120px;border-radius:50%;background:#fff2;border:2px solid #fff8;touch-action:none}
+#knob{position:absolute;left:33px;top:33px;width:50px;height:50px;border-radius:50%;background:#fffc}
+#use{right:16px;bottom:64px;z-index:2}
+#use.top{top:62px;bottom:auto}
+#card small a{color:#ffe08a}
+button:disabled{opacity:.6}
+#card .go{font-size:1.1rem;padding:12px 24px;margin:14px 0 4px}#card.w{background:none;justify-content:flex-start;padding-top:18%}
+#card{inset:0;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:24px;background:#000a}
+#card h1{font:700 4rem Charm,serif;margin:0;color:#ffe08a;text-shadow:0 2px 12px #000}
+#place b{display:inline-block;padding-top:.22em;font:700 1.45em/1.5 "Dancing Script",Charm,cursive;letter-spacing:.01em}
+#card .city{font:700 2.1rem/1.2 "Dancing Script",Charm,cursive}
+#book{inset:max(2.5%,8px) 3%;max-width:640px;margin:auto;display:flex;flex-direction:column;overflow:hidden;color:#3a240f;background:radial-gradient(#f8ecc9,#dcc08a);border:9px solid #56301a;border-radius:4px 16px 16px 4px;box-shadow:inset 34px 0 30px -22px #56301a,0 6px 40px #000c;z-index:4}
+#book .leaf{flex:1;overflow:auto;padding:14px 18px 10px 30px;transform-origin:left center;touch-action:pan-y;user-select:text;-webkit-user-select:text}
+#book h2{font:700 1.5rem/1.9 Charm,serif;margin:0 34px 12px 0;border-bottom:2px double #56301a}
+#book h3{margin:12px 0 2px;font-size:1rem}#book p{margin:0 0 10px;line-height:1.7}#book a{color:#7a2e12}#book ul{margin:0;padding-left:20px;font-size:.86rem;overflow-wrap:anywhere}
+#book .top{font-size:.85rem;color:#6d4a26;margin-right:34px}
+#book figure{margin:4px 0 12px;padding:7px 7px 5px;background:#fffaf0;border:1px solid #b79560;box-shadow:0 3px 9px #0005;transform:rotate(-.6deg)}
+#book img{display:block;width:100%;max-height:42vh;object-fit:contain;background:#2a2018}#book figcaption{font-size:.8rem;line-height:1.45;margin-top:5px;color:#5a4022}
+#book .bar{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:4px 14px 9px 28px;border-top:1px solid #b79560}#book .bar button{margin:0;min-height:42px}#book .bar:empty{display:none}
+#book .bx{position:absolute;right:6px;top:6px;margin:0;width:40px;height:40px;padding:0;z-index:1}
+#book .turn{animation:turn .38s ease-out}#book .back{animation:back .38s ease-out}
+@keyframes turn{from{transform:perspective(1100px) rotateY(-75deg);opacity:.3}}@keyframes back{from{transform:perspective(1100px) translateX(-14%) rotateY(40deg);opacity:.3}}
+@media(prefers-reduced-motion:reduce){#book .turn,#book .back{animation:none}}
+#book h1{font:700 1.8rem/1.8 Charm,serif;margin:0 0 6px}#book section{border-top:6px double #56301a;margin-top:26px;padding-top:12px}#book .vol{font-weight:700;color:#7a2e12}#book .toc button{text-align:left;margin:4px 0;font-weight:700;background:#ecd6a0;border:1px solid #b79560}
+#joy,.move{z-index:1}.move{display:flex;gap:8px;right:16px;bottom:128px}.move button{margin:0;width:64px;height:64px;border-radius:50%;padding:0;background:#fff3;color:#fff;border:2px solid #fff8;text-shadow:0 1px 3px #000;touch-action:none}.move .on{background:#f2c14eaa}
+.tally{line-height:1.5;top:50px;left:10px;font-weight:700;font-size:.92rem;text-shadow:0 1px 4px #000;pointer-events:none;z-index:2}.tally i{display:inline-block;font-style:normal;margin-left:6px}
+.find{top:104px;left:10px;width:170px;background:#fffaf0;color:#3a240f;padding:7px 7px 9px;border-radius:3px;box-shadow:0 5px 18px #000a;z-index:2;font-size:.78rem;line-height:1.4;animation:pop .45s ease-out}.find img{display:block;width:100%;height:110px;object-fit:cover;background:#2a2018;margin-bottom:5px}.find b{display:block;color:#7a2e12}.find button{font-size:.8rem;padding:6px 10px}
+@keyframes pop{from{transform:scale(.3) rotate(-14deg);opacity:0}}
+.keys{left:50%;top:84px;transform:translateX(-50%);background:#120c06d9;border:1px solid #c9973f;border-radius:10px;padding:9px 14px;z-index:2;width:max-content;max-width:min(92%,560px);box-sizing:border-box;font-size:.9rem;pointer-events:none}.keys kbd{font:700 .8rem Sarabun,sans-serif;background:#fff6e0;color:#231500;border-radius:4px;padding:1px 7px;margin-right:4px}.keys span{display:inline-block;margin:2px 12px 2px 0}
+.dot{left:50%;top:50%;width:6px;height:6px;margin:-3px;border-radius:50%;background:#fffc;box-shadow:0 0 3px #000;pointer-events:none}
+.pc #joy,.pc .move{display:none}.pc #use:before,.pc #bt button:only-child:before,.pc #card>button:before{content:"E";background:#231500;color:#f2c14e;border-radius:4px;padding:1px 7px;margin-right:7px;font-size:.8em}.pc #bt{counter-reset:k}.pc #bt button:not(:only-child):before{counter-increment:k;content:counter(k);background:#231500;color:#f2c14e;border-radius:4px;padding:1px 7px;margin-right:7px;font-size:.8em}
+.full{inset:0;z-index:3;background:#0b0705f2;display:flex;flex-direction:column}.full .roll{flex:1;overflow:auto;text-align:center;padding:0 18px}.full .foot{display:flex;flex-wrap:wrap;justify-content:center;gap:4px;padding:6px 10px 14px;background:#120c06;border-top:1px solid #c9973f}
+.full h1{font:700 clamp(2.4rem,9vw,4rem)/1.6 Charm,serif;color:#ffe08a;margin:0}.full h2{font:700 1.35rem/1.8 Charm,serif;color:#ffe08a;margin:46px 0 4px}.full p{margin:3px auto;max-width:640px}.full img{display:block;width:min(74vw,360px);max-height:46vh;object-fit:contain;margin:40px auto 6px;border:7px solid #fffaf0;background:#2a2018;box-sizing:border-box}.full small{display:block;max-width:640px;margin:2px auto;opacity:.8;overflow-wrap:anywhere}.full a{color:#ffe08a}
+.line{width:min(94%,560px);margin:auto;padding:14px 0;overflow:auto}.line h2{margin:0;text-align:center}.line p{text-align:center;min-height:3.2em}.line button{display:block;width:100%;margin:7px 0;text-align:left;min-height:46px}.line button.ok{background:#3f7d4c;color:#fff;opacity:1}.line button.no{animation:no .35s}@keyframes no{25%{transform:translateX(-9px)}75%{transform:translateX(9px)}}
+#book figcaption small{display:block;font-size:.9em;opacity:.85}.line div{display:flex;flex-direction:column}.pc .line .q{counter-reset:q}.pc .line .q button:before{counter-increment:q;content:counter(q);background:#231500;color:#f2c14e;border-radius:4px;padding:1px 7px;margin-right:9px;font-size:.85em}.pc .line .q .ok:before{content:"✓"}
+#tools{flex:none;display:flex;gap:8px}#tools button{margin:0;padding:0;width:44px;height:44px;border-radius:50%;background:#120c06b3;color:#fff6e0;border:2px solid #fff8;display:grid;place-items:center;touch-action:manipulation}#tools .off{color:#ff9d8a;border-color:#ff9d8a}svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round;pointer-events:none}#hold svg{stroke-width:4}.sheet .menu{display:flex;flex-direction:column;gap:10px;width:min(100%,300px);margin:14px auto 0}.sheet .menu button{margin:0;min-height:50px;display:flex;align-items:center;justify-content:center;gap:10px}@media(max-width:480px){.tally{top:76px}.find,.keys{top:130px}}
+.sheet{z-index:5;overflow:auto;align-items:center}.sheet .in{width:min(94%,600px);margin:auto;padding:14px 0 18px}.sheet h2{margin:0 0 6px;text-align:center}.sheet h3{margin:12px 0 4px;color:#ffe08a;font-size:1.05rem}.sheet ol{margin:0;padding-left:22px}.sheet li{margin:3px 0}.sheet .ks{display:grid;grid-template-columns:auto 1fr;gap:6px 14px;align-items:center}.sheet kbd{font:700 .85rem Sarabun,sans-serif;background:#fff6e0;color:#231500;border-radius:5px;padding:3px 9px;text-align:center}.sheet .act{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin-top:14px}.sheet .act button{margin:0;min-height:44px}.sheet .main{font-size:1.1rem;padding:11px 26px}.sheet img{width:auto;max-width:100%;max-height:62vh;margin:0 auto;border:0;border-radius:0;-webkit-touch-callout:default;-webkit-user-select:auto}.sheet p{text-align:center;margin:8px 0 0}.sheet textarea{width:100%;box-sizing:border-box;margin-top:10px;font:15px/1.5 Sarabun,sans-serif;background:#fffaf0;color:#231500;border-radius:8px;padding:8px;user-select:text;-webkit-user-select:text}
+.line .alt button{background:#3a2c1c;color:#fff6e0;border:1px solid #c9973f}.keys .n{color:#ffe08a;font-weight:700;margin-right:8px}
+@media(prefers-reduced-motion:reduce){.find,.line button.no{animation:none}}
+[hidden]{display:none!important}
+</style>
+</head>
+<body>
+<canvas id="c"></canvas>
+<div class="p" id="hud"><span id="place"></span><span id="tools"><button id="hold" title="พอสเกม" aria-label="พอสเกม" hidden><svg viewBox="0 0 24 24"><path d="M8 5v14M16 5v14"/></svg></button><button id="snd"></button></span></div>
+<div class="p" id="joy" hidden><div id="knob"></div></div>
+<button class="p" id="use" hidden></button>
+<div class="p" id="card" hidden></div>
+<div class="p" id="box" hidden><b id="nm"></b><div id="tx"></div><div id="bt"></div></div>
+<div class="p" id="book" hidden></div>
+<script src="lib/three.min.js"></script>
+<script src="lib/GLTFLoader.js"></script>
+<script src="world.js"></script>
+<script src="reader.js"></script>
+<script src="places/0.js"></script>
+<script src="places/1.js"></script>
+<script src="places/2.js"></script>
+<script src="places/3.js"></script>
+<script src="places/4.js"></script>
+<script src="places/5.js"></script>
+<script src="places/6.js"></script>
+<script src="places/7.js"></script>
+<script src="tunnel.js"></script>
+<script>
+const S=[
+{y:2026,p:"Bangkok, Thailand",k:["#5b8fd0","#f5d0a0"],gr:"#8a8279",w:"#b9674a",n:"นายสถานี",m:"station",by:["shopper","teen"],tr:1,
+l:["สวัสดีครับ ตั๋วไปเชียงใหม่ใช่ไหม ขบวนของคุณจอดรออยู่แล้ว","แปลกจัง… ตั๋วใบนี้ไม่ได้พิมพ์ปีเอาไว้ เอาเถอะ รีบขึ้นรถได้แล้วครับ"]},
+{y:1610,p:"Padua, Italy",k:["#060a24","#34386e"],gr:"#4d4038",w:"#8d6f52",n:"กาลิเลโอ กาลิเลอี",m:"galileo",by:["traveller","lady"],prop:"scope",
+l:["คนแปลกหน้าจากรถเหล็ก! มาดูกล้องของข้าสิ ข้าเห็นดวงจันทร์สี่ดวงโคจรรอบดาวพฤหัสบดี","แปลว่าไม่ใช่ทุกสิ่งหมุนรอบโลก โคเปอร์นิคัสเสนอไว้ตั้งแต่ปี 1543 ว่าโลกโคจรรอบดวงอาทิตย์","เรเนซองส์สอนให้เรากล้าถาม แท่นพิมพ์ช่วยกระจายความคิด แต่ศาสนจักรคงไม่ชอบนัก","(บันทึก: กาลิเลโอถูกศาสนจักรพิพากษาในปี 1633)"],
+q:"กาลิเลโอใช้อะไรยืนยันความคิด?",o:["หลักฐานจากการสังเกต","ตำราโบราณ","คำเล่าลือ"]},
+{y:1687,p:"Cambridge, England",k:["#7aa7c7","#dfe6d0"],gr:"#5d6b3a",w:"#c2ad85",n:"ไอแซก นิวตัน",m:"newton",by:["traveller","lady"],prop:"tree",
+l:["ข้าเพิ่งตีพิมพ์ Principia แรงที่ทำให้แอปเปิลตก คือแรงเดียวกับที่ดึงดวงจันทร์ไว้","เบคอนบอกให้สังเกตและทดลอง ฮาร์วีย์ใช้วิธีนั้นไขเรื่องเลือดไหลเวียน ส่วนข้าเขียนกฎธรรมชาติด้วยคณิตศาสตร์","เมื่อคนเข้าใจกฎของธรรมชาติ ก็จะเริ่มสร้างเครื่องจักรมาใช้พลังของมัน"],
+q:"งานของนิวตันแสดงให้เห็นอะไร?",o:["ธรรมชาติอธิบายด้วยกฎคณิตศาสตร์ได้","โลกแบน","การทดลองไม่จำเป็น"]},
+{y:1776,p:"Birmingham, England",k:["#77736d","#c9b59a"],gr:"#4a423a",w:"#7c4a35",n:"เจมส์ วัตต์",m:"watt",by:["lady","traveller"],prop:"wheel",
+l:["เครื่องจักรไอน้ำของนิวโคเมนเปลืองถ่านหินมาก ข้าจึงเพิ่มตัวควบแน่นแยก จดสิทธิบัตรปี 1769","อังกฤษมีถ่านหิน เหล็ก เงินทุน อาณานิคม และแรงงานจากชนบท ทุกอย่างพร้อมพอดี","ฮาร์กรีฟส์ก็มีเครื่องปั่นด้ายสปินนิงเจนนีแล้ว ต่อไปโรงงานไม่ต้องพึ่งแรงน้ำอีก"],
+q:"ทำไมอังกฤษปฏิวัติอุตสาหกรรมก่อน?",o:["ทรัพยากร ทุน แรงงาน และตลาดพร้อม","อากาศร้อนกว่า","ไม่ค้าขายกับใคร"]},
+{y:1825,p:"Darlington, England",k:["#6fa3d8","#e8e2cc"],gr:"#6a6350",w:"#9a7a5a",n:"จอร์จ สตีเฟนสัน",m:"stephenson",by:["gent","lady"],tr:1,loco:1,
+l:["ดูหัวรถจักรโลโคโมชันสิ! วันนี้เราเปิดทางรถไฟสต็อกตัน–ดาร์ลิงตัน","ถ่านหิน สินค้า และผู้คนจะไปได้ไกลและเร็วขึ้น เมืองกับการค้าจะโตอีกมาก","รถไฟที่เจ้านั่งมา ก็สืบสายมาจากวันนี้นี่แหละ"],
+q:"รถไฟส่งผลอย่างไร?",o:["ขนส่งเร็ว เมืองและการค้าขยาย","ทุกคนกลับไปทำนา","การค้าหยุดลง"]},
+{y:1833,p:"Manchester, England",k:["#45444a","#8d8378"],gr:"#35302d",w:"#5e3a30",n:"แมรี่ เด็กโรงงาน (ตัวละครสมมติ)",m:"mary",by:["lady","gent"],prop:"smoke",
+l:["หนูทำงานในโรงทอผ้าวันละหลายชั่วโมง ฝุ่นฝ้ายเต็มไปหมดเลย","ปีนี้มีกฎหมายโรงงาน ห้ามจ้างเด็กอายุต่ำกว่า 9 ปีในโรงทอผ้าแทบทุกชนิด","(บันทึก: เมืองแออัดและการเอาเปรียบแรงงาน นำไปสู่สหภาพแรงงาน และแนวคิดสังคมนิยมของมาร์กซ์ในปี 1848)"],
+q:"ข้อใดเป็นด้านลบของการปฏิวัติอุตสาหกรรม?",o:["แรงงานเด็กและชุมชนแออัด","มีเสื้อผ้าราคาถูก","เดินทางเร็วขึ้น"]},
+{y:1879,p:"Menlo Park, USA",k:["#0b0d1c","#2b2440"],gr:"#3b332b",w:"#4f4336",n:"โทมัส เอดิสัน",m:"edison",by:["gent","lady"],prop:"bulb",
+l:["หลอดไส้คาร์บอนของเราติดได้นานแล้ว! สวอนที่อังกฤษก็กำลังทำเรื่องเดียวกัน","ฟาราเดย์พบหลักการผลิตไฟฟ้าในปี 1831 ส่วนเบสเซเมอร์ทำให้เหล็กกล้าราคาถูก","โทรศัพท์ของเบลล์ก็มาแล้ว อีกไม่นานจะมีรถยนต์ และเมืองที่ไม่เคยหลับ"],
+q:"การค้นพบใดเป็นพื้นฐานของเครื่องกำเนิดไฟฟ้า?",o:["การเหนี่ยวนำแม่เหล็กไฟฟ้าของฟาราเดย์","วัคซีนของเจนเนอร์","เครื่องปั่นด้าย"]},
+{y:2026,p:"เชียงใหม่",k:["#5b8fd0","#f5d0a0"],gr:"#8a8279",w:"#7f93a8",n:"นายสถานี",m:"station",by:["teen","shopper"],tr:1,
+l:["ยินดีต้อนรับกลับ! จากกล้องของกาลิเลโอถึงหลอดไฟของเอดิสัน โลกเปลี่ยนไปทั้งใบ","ด้านดีคือการแพทย์ การขนส่ง ไฟฟ้า และการสื่อสาร ด้านเสียคือแรงงานถูกเอาเปรียบ การล่าอาณานิคมเพื่อหาวัตถุดิบ และโลกร้อน","วันนี้เราอยู่ในยุค AI คุณจะใช้บทเรียนจากอดีตอย่างไร?"]}];
+// [เหตุการณ์ร่วมยุค, สาเหตุ, เรื่องราว, ผลถึงวันนี้]
+const B=[["ตั๋วของคุณ: กรุงเทพ–เชียงใหม่"],
+["กาลิเลโอพิมพ์หนังสือเล่าสิ่งที่เห็นจากกล้อง|เคปเลอร์เพิ่งเสนอว่าดาวเคราะห์โคจรเป็นวงรี (1609)|กล้องโทรทรรศน์เพิ่งถูกคิดขึ้นในเนเธอร์แลนด์ (1608)","เรเนซองส์ทำให้คนกล้าตั้งคำถาม และแท่นพิมพ์ช่วยให้ความรู้แพร่เร็ว","กาลิเลโอพบภูเขาบนดวงจันทร์ ดวงจันทร์ของดาวพฤหัสบดี และต่อมาคือเฟสของดาวศุกร์ ซึ่งสนับสนุนโคเปอร์นิคัส ปี 1633 เขาถูกศาสนจักรตัดสินให้กักบริเวณ","การเชื่อหลักฐานมากกว่าอำนาจ กลายเป็นหัวใจของวิทยาศาสตร์และการสำรวจอวกาศ"],
+["นิวตันตีพิมพ์ Principia|ราชสมาคมแห่งลอนดอน (ตั้งปี 1660) เป็นศูนย์รวมนักวิทยาศาสตร์|อีกปีเดียวอังกฤษจะเกิดการปฏิวัติอันรุ่งโรจน์","งานของโคเปอร์นิคัส เคปเลอร์ และกาลิเลโอ บวกกับวิธีทดลองที่เบคอนเสนอ","นิวตันเสนอกฎการเคลื่อนที่ 3 ข้อและกฎแรงโน้มถ่วงสากล ใช้ได้ทั้งของบนโลกและดวงดาว โดยเอดมันด์ แฮลลีย์ ช่วยออกค่าพิมพ์","จุดประกายยุคภูมิธรรม และเป็นพื้นฐานของวิศวกรรม เครื่องจักร และจรวด"],
+["เครื่องจักรไอน้ำของวัตต์เริ่มใช้งานจริง|อดัม สมิธ พิมพ์ “ความมั่งคั่งของชาติ”|สหรัฐอเมริกาประกาศอิสรภาพ","เหมืองถ่านหินต้องสูบน้ำออก และอังกฤษมีทุนจากการค้ากับอาณานิคม","ตัวควบแน่นแยกทำให้ใช้ถ่านหินน้อยลงมาก วัตต์ร่วมทุนกับแมทธิว โบลตัน ต่อมาปรับเครื่องให้หมุนเครื่องจักรในโรงงานได้","เกิดระบบโรงงาน การผลิตจำนวนมาก และการพึ่งเชื้อเพลิงฟอสซิล"],
+["เปิดทางรถไฟสต็อกตัน–ดาร์ลิงตัน|รถจักร Locomotion No.1 ออกวิ่ง|ฝั่งสยาม รัชกาลที่ 3 เพิ่งครองราชย์ (1824)","เหมืองถ่านหินต้องการการขนส่งที่เร็วและถูกกว่าใช้ม้า","สตีเฟนสันเป็นวิศวกรของเส้นทางนี้ อีก 5 ปีต่อมาจึงเปิดสายลิเวอร์พูล–แมนเชสเตอร์","รถไฟแพร่ไปทั่วโลก สยามเปิดรถไฟหลวงสายแรกปี 1897 และรางไปถึงเชียงใหม่ราวปี 1922"],
+["อังกฤษออกกฎหมายโรงงาน|ผ่านกฎหมายเลิกทาสในจักรวรรดิอังกฤษ|แมนเชสเตอร์เป็นศูนย์กลางอุตสาหกรรมฝ้าย","โรงงานต้องการแรงงานราคาถูก คนชนบทอพยพเข้าเมือง","กฎหมายห้ามจ้างเด็กต่ำกว่า 9 ปีในโรงทอผ้าส่วนใหญ่ จำกัดชั่วโมงทำงานของเด็กโต และตั้งผู้ตรวจโรงงาน","เป็นรากฐานของกฎหมายแรงงานและสิทธิเด็กในปัจจุบัน"],
+["เอดิสันทำหลอดไฟที่ติดได้นาน|ซีเมนส์สาธิตรถไฟไฟฟ้าที่เบอร์ลิน|การปฏิวัติอุตสาหกรรมครั้งที่ 2 กำลังเร่งตัว","ความรู้แม่เหล็กไฟฟ้าของฟาราเดย์ และการลงทุนในห้องวิจัย","ทีมของเอดิสันทดลองไส้หลอดจำนวนมาก และในปี 1882 เปิดสถานีจ่ายไฟในนิวยอร์ก","เกิดโครงข่ายไฟฟ้า อุตสาหกรรมใหม่ และปูทางสู่โลกดิจิทัล"],
+["ยุคดิจิทัลและ AI|โลกกำลังรับมือภาวะโลกร้อน|พลังงานสะอาดและรถไฟฟ้า"]];
+const R=new T.WebGLRenderer({canvas:c,antialias:true,alpha:true});
+R.outputEncoding=T.sRGBEncoding;R.toneMapping=T.ACESFilmicToneMapping;
+R.shadowMap.enabled=true;R.shadowMap.type=T.PCFShadowMap;R.shadowMap.autoUpdate=false;
+const scene=new T.Scene(),cam=new T.PerspectiveCamera(72,1,.15,700);cam.rotation.order='YXZ';
+const hemi=new T.HemisphereLight(0xffffff,0x554433,.7),sun=new T.DirectionalLight(0xfff0d8,.9);
+sun.position.set(-7,13,6);sun.castShadow=true;sun.shadow.mapSize.set(1024,1024);sun.shadow.normalBias=.04;sun.shadow.bias=-.0006;Object.assign(sun.shadow.camera,{left:-17,right:17,top:17,bottom:-17,near:1,far:60});scene.add(hemi,sun,sun.target);
+let world,i=0,next=0,mode='idle',t=0,t0=0,cue=0,yaw=0,pitch=0,jx=0,jy=0,score=0,ac,mute=false,typer,talking=false,npc,spin,puffs=[],walkers=[],strollers=[],people=[],rings=[];
+
+const fill=new T.PointLight(0xffe8d0,.3,5);cam.add(fill);scene.add(cam);
+const M=(color,o={})=>{const m=new T.MeshStandardMaterial({roughness:.85,...o,color:lin(color)});if(o.emissive)m.emissive=lin(o.emissive);return m};
+const pict=k=>{const x=new T.CanvasTexture(k);x.encoding=T.sRGBEncoding;return x};
+function canvas(w,h){const k=document.createElement('canvas');k.width=w;k.height=h;return[k,k.getContext('2d')]}
+function tex(col,bw,bh,rx,ry){const[k,g]=canvas(256,256);g.fillStyle=col;g.fillRect(0,0,256,256);
+ for(let y=0;y<256;y+=bh)for(let x=-(y/bh%2)*bw/2;x<256;x+=bw){g.fillStyle=`rgba(${Math.random()<.5?'0,0,0':'255,255,255'},${Math.random()*.2})`;g.fillRect(x,y,bw,bh);g.strokeStyle='#0007';g.lineWidth=3;g.strokeRect(x,y,bw,bh)}
+ for(let n=0;n<2500;n++){g.fillStyle=n%2?'#0003':'#fff2';g.fillRect(Math.random()*256,Math.random()*256,2,2)}
+ const x=pict(k);x.wrapS=x.wrapT=T.RepeatWrapping;x.repeat.set(rx,ry);return x}
+function planks(col,rx,ry){const[k,g]=canvas(256,256);g.fillStyle=col;g.fillRect(0,0,256,256);
+ for(let n=0;n<420;n++){const y=Math.random()*256;g.strokeStyle=n%3?'rgba(30,10,0,.13)':'rgba(255,190,120,.10)';g.lineWidth=.5+Math.random()*1.6;g.beginPath();g.moveTo(0,y);g.bezierCurveTo(80,y+Math.random()*8-4,170,y+Math.random()*8-4,256,y);g.stroke()}
+ for(let y=0;y<256;y+=64){g.fillStyle='rgba(20,6,0,.55)';g.fillRect(0,y,256,3);g.fillStyle='rgba(255,200,140,.18)';g.fillRect(0,y+3,256,2)}
+ const x=pict(k);x.wrapS=x.wrapT=T.RepeatWrapping;x.repeat.set(rx,ry);return x}
+function mesh(geo,mat,x,y,z,p=world){const m=new T.Mesh(geo,mat);m.position.set(x,y,z);m.castShadow=m.receiveShadow=true;p.add(m);return m}
+const cube=(w,h,d,m,x,y,z,p)=>mesh(new T.BoxGeometry(w,h,d),m,x,y,z,p);
+const cyl=(a,b,h,m,x,y,z,p)=>mesh(new T.CylinderGeometry(a,b,h,20),m,x,y,z,p);
+const ball=(r,m,x,y,z,p)=>mesh(new T.SphereGeometry(r,20,16),m,x,y,z,p);
+function sky(...stops){const[k,g]=canvas(4,512),l=g.createLinearGradient(0,0,0,512);for(const[a,b]of stops)l.addColorStop(a,b);g.fillStyle=l;g.fillRect(0,0,4,512);scene.background=pict(k)}
+// ออกจากยุคเดิม: คืนหน่วยความจำของฉากเก่าทั้งหมด (ยกเว้นโมเดลที่ใช้ซ้ำ) ไม่งั้นมือถือจะค่อย ๆ อืด
+function reset(){if(world){scene.remove(world);world.traverse(o=>{if(o.isSkinnedMesh)o.skeleton.dispose();if(!(o.isMesh||o.isSprite)||o.geometry.userData.keep)return;if(o.isMesh)o.geometry.dispose();const m=o.material;if(m.userData.keep)return;if(m.map&&!m.userData.map)wipe(m.map);m.dispose()});world.clear();purge()}
+ if(scene.background)scene.background.dispose();
+ world=new T.Group();scene.add(world);SOLID=[];puffs=[];walkers=[];strollers=[];people=[];rings=[];spin=null;npc=null;scene.fog=null}
+// รวมชิ้นส่วนที่อยู่นิ่งและใช้วัสดุเดียวกันเป็นชิ้นเดียว: การ์ดจอวาดน้อยครั้งลงมาก
+function bake(){const by=new Map(),n=new T.Matrix3(),v=new T.Vector3();
+ for(const o of[...world.children])if(o.isMesh&&!o.geometry.userData.keep&&!o.userData.live){o.updateMatrixWorld();if(!by.has(o.material))by.set(o.material,[]);by.get(o.material).push(o)}
+ by.forEach((list,mat)=>{if(list.length<2)return;let vs=0,is=0;for(const o of list){vs+=o.geometry.attributes.position.count;is+=o.geometry.index.count}
+  const P=new Float32Array(vs*3),N=new Float32Array(vs*3),U=new Float32Array(vs*2),I=new(vs>65535?Uint32Array:Uint16Array)(is);let a=0,b=0;
+  for(const o of list){const g=o.geometry,p=g.attributes.position,q=g.attributes.normal;n.getNormalMatrix(o.matrixWorld);U.set(g.attributes.uv.array,a*2);
+   for(let k=0;k<p.count;k++){v.fromBufferAttribute(p,k).applyMatrix4(o.matrixWorld).toArray(P,(a+k)*3);v.fromBufferAttribute(q,k).applyMatrix3(n).normalize().toArray(N,(a+k)*3)}
+   for(let k=0;k<g.index.count;k++)I[b+k]=g.index.array[k]+a;a+=p.count;b+=g.index.count;world.remove(o);g.dispose()}
+  const g=new T.BufferGeometry();g.setAttribute('position',new T.BufferAttribute(P,3));g.setAttribute('normal',new T.BufferAttribute(N,3));g.setAttribute('uv',new T.BufferAttribute(U,2));g.setIndex(new T.BufferAttribute(I,1));mesh(g,mat,0,0,0)})}
+
+// ---------- โมเดล 3 มิติ (ที่มาและสัญญาอนุญาตอยู่ใน CREDITS.txt) ----------
+const G={},gl=new T.GLTFLoader(),wait=ms=>new Promise(r=>setTimeout(r,ms));
+const needs=n=>[S[n].m,'aunt',...S[n].by,...(PLACE[n].folk||[]).map(f=>f.m),'@props','@plants',...(PLACE[n].own?['@p'+n]:[]),...(S[n].loco?['locomotion']:S[n].tr?['express']:[])];
+function model(n){if(!G[n]){const p=G[n]=gl.loadAsync((n[0]=='@'?'scenery/'+n.slice(1):'models/'+n)+'.glb').then(g=>{g.scene.traverse(o=>{if(!o.isMesh)return;o.castShadow=o.receiveShadow=true;o.geometry.userData.keep=1});
+  p.g=g;return g});p.catch(()=>{delete G[n]})}return G[n]}
+async function ready(n){for(;;)try{return await Promise.all([...needs(n).map(model),picsReady(n)])}catch(e){await wait(1500)}}
+const loaded=n=>needs(n).every(m=>G[m]&&G[m].g)&&picsLoaded(n);
+function copy(src){const out=src.clone(),a=[],b=[];src.traverse(o=>a.push(o));out.traverse(o=>b.push(o));
+ b.forEach((o,k)=>{if(o.isSkinnedMesh)o.bind(new T.Skeleton(a[k].skeleton.bones.map(x=>b[a.indexOf(x)]),a[k].skeleton.boneInverses),a[k].bindMatrix)});return out}
+function person(name,x,z,clip='Idle'){const src=G[name].g,g=new T.Group(),m=copy(src.scene),u=g.userData;g.add(m);g.position.set(x,0,z);world.add(g);people.push(g);u.b={};u.look=Math.random()*9;u.wink=2;
+ m.traverse(o=>{if(o.isBone)u.b[o.name]=o;if(o.morphTargetInfluences){u.f=o.morphTargetInfluences;u.fi=o.morphTargetDictionary}});
+ u.mix=new T.AnimationMixer(m);u.act=u.mix.clipAction(src.animations.find(a=>a.name==clip)||src.animations[0]);u.act.play();u.mix.setTime(Math.random()*3);g.updateMatrixWorld(true);u.eye=u.b.Head.getWorldPosition(new T.Vector3()).y;return g}
+const AX=new T.Vector3(1,0,0),AY=new T.Vector3(0,1,0),AZ=new T.Vector3(0,0,1),q1=new T.Quaternion(),q2=new T.Quaternion(),v1=new T.Vector3();
+// หมุนกระดูกรอบแกนของตัวละคร (ไม่ใช่แกนของกระดูกเอง) ทับบนท่าจากแอนิเมชัน
+function bend(g,name,axis,a){const b=g.userData.b[name];b.parent.updateWorldMatrix(true,false);g.getWorldQuaternion(q1);b.parent.getWorldQuaternion(q2).invert();v1.copy(axis).applyQuaternion(q1).applyQuaternion(q2);b.quaternion.premultiply(q1.setFromAxisAngle(v1.normalize(),a))}
+function sit(g){for(const d of['Left','Right']){bend(g,d+'UpLeg',AX,-1.45);bend(g,d+'Leg',AX,1.5)}}
+// ปากขยับตามเสียงพากย์จริง: voice/lips.json เก็บความดังของแต่ละคลิป 20 ครั้งต่อวินาที
+let LIPS={},clip='',clip0=0;fetch('voice/lips.json').then(r=>r.json()).then(j=>LIPS=j).catch(()=>{});
+function mouth(){if(voiced){const l=LIPS[clip];if(!clip0)return 0;if(l&&Math.abs((au.duration||l[0])-l[0])<.4)return(+l[1][Math.floor((performance.now()-clip0)/50)]||0)/9;return .25+.5*Math.abs(Math.sin(t*.35))}
+ return talking&&(mute||!LIPS[clip])?.25+.5*Math.abs(Math.sin(t*.35)):0}
+function act(g,dt,speaking){const u=g.userData;u.mix.update(dt);if(!u.f)return;
+ const f=u.f,i=u.fi,ease=(k,v,s)=>f[i[k]]+=(v-f[i[k]])*(1-Math.exp(-dt*s)),open=speaking?mouth():0;
+ u.go=(u.go||0)+((speaking&&(talking||voiced)?1:0)-(u.go||0))*(1-Math.exp(-dt*4));u.look+=dt;
+ ease('open',open,24);ease('smile',speaking?.25+.35*Math.max(0,Math.sin(u.look*.7)):.2,4);ease('brow',u.go*(.35+.65*Math.max(0,Math.sin(u.look*1.3)))*(.4+open),7);
+ u.wink-=dt;if(u.wink<-.14)u.wink=1.6+Math.random()*3;f[i.blink]=u.wink<0?Math.sin(-u.wink/.14*Math.PI):0;
+ if(u.go>.02){const a=u.go,s=u.look;bend(g,'Head',AX,a*(.05*Math.sin(s*2.1)+.07*f[i.open]));bend(g,'Head',AY,a*.1*Math.sin(s*.9));bend(g,'Spine2',AY,a*.05*Math.sin(s*.8));
+  bend(g,'RightForeArm',AX,-a*(.95+.3*Math.sin(s*1.9)));bend(g,'RightForeArm',AY,a*.25*Math.sin(s*1.4));bend(g,'LeftForeArm',AX,-a*(.5+.35*Math.sin(s*1.2+2)))}}
+
+// ป้ายสถานี: ชื่อเมืองภาษาอังกฤษตัวเขียน (เชียงใหม่เป็นไทย) อ่านได้ทั้งสองด้าน
+function sign(text){const[k,g]=canvas(1024,256);g.fillStyle='#14324a';g.fillRect(0,0,1024,256);g.strokeStyle='#e8d9a8';g.lineWidth=12;g.strokeRect(14,14,996,228);g.lineWidth=3;g.strokeRect(30,30,964,196);
+ g.fillStyle='#fff6dc';g.textAlign='center';g.textBaseline='middle';const thai=/[ก-๙]/.test(text);g.font=thai?'700 118px Charm':'700 116px "Dancing Script"';g.fillText(text,512,thai?136:134,920);
+ const m=new T.MeshBasicMaterial({toneMapped:false,map:pict(k)});for(const f of[0,1])mesh(new T.PlaneGeometry(3.6,.9),m,-.6,3.35,f?-10.1:-10).rotation.y=f*Math.PI;
+ for(const x of[-2.3,1.1])cyl(.05,.05,3.1,M('#222'),x,1.5,-10.05)}
+
+const X=3.85; // กึ่งกลางราง
+function train(name,z){const o=G[name].g.scene.clone();o.position.set(X,0,z);world.add(o);return o}
+function smoke(n,r,col,x,y,z,op=.5,big=1){if(!MAT.puff){const[k,g]=canvas(128,128);for(let n=0;n<26;n++){const a=Math.random()*6.3,d=Math.random()*30,X=64+Math.cos(a)*d,Y=64+Math.sin(a)*d,q=12+Math.random()*20,s=g.createRadialGradient(X,Y,0,X,Y,q);s.addColorStop(0,'rgba(255,255,255,.3)');s.addColorStop(1,'rgba(255,255,255,0)');g.fillStyle=s;g.fillRect(0,0,128,128)}MAT.puff=new T.CanvasTexture(k)}
+ for(let k=0;k<n;k++){const m=new T.Sprite(new T.SpriteMaterial({map:MAT.puff,color:lin(col),transparent:true,depthWrite:false,rotation:k*2}));m.material.userData.map=1;world.add(m);puffs.push([m,x,y,z,k/n,r*3.4,big,op])}}
+function express(){train('express',-15.5);smoke(10,.3,'#eee',X,4.6,-13.5);
+ const[k,g]=canvas(1024,96);g.fillStyle='#4a0a0e';g.fillRect(0,0,1024,96);g.fillStyle='#f0c868';g.font='700 62px Sarabun';g.textAlign='center';g.fillText('กรุงเทพ–เชียงใหม่',512,68);
+ const map=new T.MeshBasicMaterial({toneMapped:false,map:pict(k)});for(const[y,z,w,x]of[[2.3,.15,4.4,1.285],[1.86,8.5,4.2,1.42]])mesh(new T.PlaneGeometry(w,w*.09),map,X-x,y,z).rotation.y=-Math.PI/2}
+function build(s){reset();scenery(S.indexOf(s));
+ const iron=M('#22242a',{metalness:.7,roughness:.4}),wood=M('#fff',{map:planks('#6e4c33',1,1)}),glow=M('#ffe6a0',{emissive:'#ffb640',emissiveIntensity:2.5});
+ if(PLACE[i].train)PLACE[i].train();else if(s.loco){train('locomotion',-14.2);smoke(10,.3,'#ddd',X,5.2,-13.2)}else if(s.tr)express();
+ const brass=M('#b8892f',{metalness:.8,roughness:.3});
+ if(s.prop=='scope'){for(const a of[-.3,0,.3])cyl(.03,.03,1.3,wood,1+a,.62,-6-(a?0:.25)).rotation.set(a?0:.4,0,a);cyl(.14,.09,1.3,brass,1,1.45,-6).rotation.set(0,0,-1.1);cube(1.2,.8,.7,wood,-1.8,.4,-6.5);for(let n=0;n<4;n++)cube(.4,.08,.3,M(['#7a2b22','#24466b'][n%2]),-1.8,.85+n*.09,-6.5)}
+ if(s.prop=='wheel'){spin=new T.Group();spin.position.set(-2.4,1.7,-7);world.add(spin);mesh(new T.TorusGeometry(1.2,.1,10,40),iron,0,0,0,spin);for(let n=0;n<4;n++)cube(2.4,.08,.08,brass,0,0,0,spin).rotation.z=n*.785}
+ if(s.prop=='bulb'){for(let n=0;n<6;n++){cube(.02,.5,.02,iron,-3.7+n,3.9,-7);ball(.13,glow,-3.7+n,3.6,-7)}cube(5.6,.05,.05,iron,-1.2,4.15,-7);for(const x of[-4,1.6])cyl(.06,.08,4.2,wood,x,2.1,-7);cube(2,.9,1,wood,-2,.45,-6.8)}
+ sign(s.p);bake();npc=person(s.m,0,-6);
+ walkers=s.by.map((m,n)=>{const w=person(m,-4.2-n*.75,n?-2:-11,'Walk');w.userData.d=n?-1:1;w.rotation.y=n?Math.PI:0;return w});
+ // คนเดินเพิ่มของแต่ละเมือง: {m,path:[[x,z],[x,z],...],v} เดินวน หรือ {m,at:[x,z],ry} ยืนอยู่กับที่
+ strollers=(PLACE[i].folk||[]).map(f=>{const p=f.path||[f.at],w=person(f.m,p[0][0],p[0][1],f.path?'Walk':'Idle');w.userData.path=f.path;w.userData.leg=1;w.userData.v=f.v||1.1;w.rotation.y=f.ry||0;return w});shine(PLACE[S.indexOf(s)].sky)}
+
+function plate(text,x,y,z){const[k,g]=canvas(128,64);g.fillStyle='#d9a94a';g.fillRect(0,0,128,64);g.fillStyle='#231500';g.font='700 36px Sarabun';g.textAlign='center';g.fillText(text,64,45);mesh(new T.PlaneGeometry(.44,.22),new T.MeshBasicMaterial({toneMapped:false,map:pict(k)}),x,y,z).rotation.y=-Math.PI/2}
+function cabin(){Ride.cabin()}
+function vortex(){reset();inside();TUNNEL.start(i,next,parseInt(place.textContent.slice(5))||S[i].y);ahead(next)} // อุโมงค์อยู่ใน tunnel.js
+
+function tone(a,b,d,type='sine',v=.08){if(!ac||mute||paused)return;const o=ac.createOscillator(),n=ac.createGain(),s=ac.currentTime;o.type=type;o.frequency.setValueAtTime(a,s);o.frequency.exponentialRampToValueAtTime(b,s+d);n.gain.setValueAtTime(v,s);n.gain.exponentialRampToValueAtTime(.001,s+d);o.connect(n).connect(ac.destination);o.start();o.stop(s+d)}
+function noise(d,v,hz){if(!ac||mute||paused)return;const b=ac.createBuffer(1,ac.sampleRate*d,ac.sampleRate),a=b.getChannelData(0);for(let n=0;n<a.length;n++)a[n]=(Math.random()*2-1)*(1-n/a.length);const s=ac.createBufferSource(),l=ac.createBiquadFilter(),m=ac.createGain();s.buffer=b;l.frequency.value=hz;m.gain.value=v;s.connect(l).connect(m).connect(ac.destination);s.start()}
+const whistle=()=>{if(Ride.whistle())return;tone(520,500,1.3,'sawtooth',.06);tone(660,640,1.3,'sawtooth',.05)};
+// เสียงพากย์: ไฟล์ voice/<รหัส>.mp3 เปลี่ยนเสียงได้โดยวางไฟล์ชื่อเดิมทับ
+const au=new Audio();let voiced=false;
+au.onended=au.onerror=()=>{voiced=false};
+au.onplaying=()=>{clip0=performance.now()-au.currentTime*1000};
+function speak(id){clip=id;clip0=0;if(mute||!id)return;au.src='voice/'+id+'.mp3';voiced=true;const p=au.play();if(p)p.catch(()=>voiced=false)}
+function hush(){voiced=false;au.pause()}
+function unlock(){au.muted=true;au.src='voice/0-3.mp3';const done=()=>{if(!voiced)au.pause();au.muted=false};const p=au.play();if(p)p.then(done,done);else done()}
+function close(){box.hidden=book.hidden=true;hush();clearInterval(typer);talking=false}
+function say(name,text,btns=[],id=''){box.hidden=false;nm.textContent=name;tx.textContent='';bt.textContent='';clearInterval(typer);let k=0;talking=true;
+ typer=setInterval(()=>{if(paused)return;tx.textContent=text.slice(0,++k);if(k>=text.length){clearInterval(typer);talking=false}},28);
+ hush();speak(id);
+ for(const[label,fn]of btns){const b=document.createElement('button');b.textContent=label;b.onclick=()=>{tone(700,900,.08);fn()};bt.append(b)}}
+function button(el,label,fn){const b=document.createElement('button');b.textContent=label;b.onclick=fn;el.append(b)}
+
+function choices(){say('ไปต่อกันเถอะ','อยากอ่านเรื่องของยุคนี้เพิ่ม หรือขึ้นรถไฟต่อ?',[['อ่านต่อ',read],['ขึ้นรถไฟไปต่อ',()=>travel(i+1)],...Play.more()])}
+const read=()=>openBook(i);
+let face=false,who=null; // who: คนที่คุยด้วยตอนนี้ ถ้าว่างคือตัวละครหลัก {g,n,x,z} = ตัว ชื่อ ทิศที่หันหน้า
+function talk(){face=true;const s=S[i];let k=0;use.hidden=joy.hidden=true;jx=jy=0;
+ const step=()=>{
+  if(k<s.l.length){const line=s.l[k++],note=line.match(/^\(บันทึก: (.*)\)$/);return say(note?'บันทึกประวัติศาสตร์':s.n,note?note[1]:line,[['ต่อไป',step]],i+'-'+k)}
+  if(i==0)return say(s.n,'เชิญขึ้นรถได้เลยครับ',[['ขึ้นรถไฟ',()=>travel(1)],['อ่านสมุดรถไฟไทย',read],...Play.more()],'0-3');
+  if(s.q)return say('ด่านประทับตั๋ว',s.q,[0,1,2].map(a=>(a+i)%3).map(a=>[s.o[a],()=>{if(a==0){score++;tone(600,1200,.4,'triangle',.15)}else tone(220,110,.4,'square',.06);Play.asked();say(a==0?'ถูกต้อง! ได้ตราประทับ':'ยังไม่ใช่','คำตอบคือ '+s.o[0],[['ต่อไป',choices]])}]));
+  say('จบการเดินทาง',`คุณได้ตราประทับ ${score} จาก 6 ดวง ขอบคุณที่ร่วมเดินทาง`,[['ด่านสุดท้าย: ต่อเส้นเวลา',Play.puzzle],['อ่านสมุดเล่มสุดท้าย',read],['ดูเครดิตท้ายเรื่อง',Play.credits],...Play.more()])};
+ step()}
+
+function travel(n){TUNNEL.prep();ready(n);model('player').catch(()=>{});face=false;close();next=n;mode='cab';t0=performance.now()-(i?6500:0);cue=i?2:0;cabin();joy.hidden=card.hidden=true;whistle();use.hidden=false;use.className='p top';use.textContent='ข้ามคัตซีน'}
+function warp(){close();Ride.enter();mode='warp';t0=performance.now();card.hidden=false;card.className='p w';vortex();use.hidden=false;use.className='p';use.textContent='ข้ามคัตซีน'}
+// ความละเอียดปรับเอง: ถ้าเครื่องวาดไม่ทันจะลดจำนวนพิกเซลทีละขั้น ภาพจึงยังลื่น
+let res=Math.min(devicePixelRatio,2),last=0,slow=0,seen=0,tick=0,foot=0,rail=0;
+function pace(ms){if(document.hidden||ms>250)return;seen++;slow+=ms;if(seen<45)return;const avg=slow/seen;seen=slow=0;if(avg>21&&res>.75){res=Math.max(.75,res*.82);R.setPixelRatio(res);size()}
+ else if(avg>30&&sun.castShadow){sun.castShadow=false;for(const m of Object.values(MAT))if(m.normalMap){m.normalMap=null;m.needsUpdate=true}}} // ยังช้าอยู่: ปิดเงาและลายนูน
+function loop(now=0){requestAnimationFrame(loop);const ms=now-last;if(ms<8.9&&last)return;last=now;if(paused)return;pace(ms);
+ const dt=Math.min(.05,ms/1000),k=dt*60,near=a=>1-(1-a)**k;t+=k;const u=(performance.now()-t0)/1000,fast=Play.frame(dt,k);
+ if(mode=='walk'&&box.hidden&&book.hidden){const moving=Math.hypot(jx,jy)>.1,p=cam.position;
+  const A=area();p.x=Math.max(A[0],Math.min(A[1],p.x+(jx*Math.cos(yaw)+jy*Math.sin(yaw))*.07*k*fast));
+  p.z=Math.max(A[2],Math.min(A[3],p.z+(jy*Math.cos(yaw)-jx*Math.sin(yaw))*.07*k*fast));
+  for(const[x,z,r]of[...SOLID,[npc.position.x,npc.position.z,1]]){const a=p.x-x,b=p.z-z,d=Math.hypot(a,b)||.01;if(d<r){p.x=x+a/d*r;p.z=z+b/d*r}}
+  p.y=1.7+Play.hop+(moving&&!Play.hop?Math.sin(t*.25*fast)*.045:0);if(moving&&!Play.hop&&(foot+=k*fast)>24){foot=0;noise(.09,.35,250)}
+  const close=Math.hypot(p.x-npc.position.x,p.z-npc.position.z)<2.8;joy.hidden=false;const shop=!close&&Tea.near();use.hidden=!close&&!shop;if(close||shop){use.className='p';const l=shop?Tea.cups.has(i)?'ทักทายป้า':'ซื้อชาไทย':'คุยกับ '+S[i].n.split(' ')[0];if(use.textContent!=l)use.textContent=l}}
+ if(mode=='walk'&&face){const g=who?who.g:npc,p=cam.position,n=g.position,e=g.userData.eye,d=who?1.32:.95;p.x+=(n.x+(who?who.x*d:-.22)-p.x)*near(.07);p.z+=(n.z+(who?who.z*d:d)-p.z)*near(.07);p.y+=(e+.1-p.y)*near(.07);{let a=-Math.atan2(n.x-p.x,p.z-n.z)-yaw;yaw+=Math.atan2(Math.sin(a),Math.cos(a))*near(.1)};pitch+=(-.16-pitch)*near(.1)}
+ if(mode=='walk'||mode=='card'){cam.rotation.set(pitch,yaw,0);
+  npc.rotation.y=Math.atan2(cam.position.x-npc.position.x,cam.position.z-npc.position.z);
+  for(const w of walkers){const a=w.userData;w.position.z+=a.d*1.15*dt;if(w.position.z>-1.4||w.position.z<-15)a.d=w.position.z>-1.4?-1:1;const to=a.d>0?0:Math.PI;w.rotation.y+=(to-w.rotation.y)*near(.08)}
+  for(const w of strollers){const a=w.userData;if(!a.path)continue;const[x,z]=a.path[a.leg],dx=x-w.position.x,dz=z-w.position.z,d=Math.hypot(dx,dz);if(d<.15){a.leg=(a.leg+1)%a.path.length;continue}const s=Math.min(d,a.v*dt);w.position.x+=dx/d*s;w.position.z+=dz/d*s;let q=Math.atan2(dx,dz)-w.rotation.y;q=Math.atan2(Math.sin(q),Math.cos(q));w.rotation.y+=q*near(.1)}}
+ if(PLACE[i].tick&&(mode=='walk'||mode=='card'))PLACE[i].tick(dt,t/60); // ของเคลื่อนไหวในเมือง
+ for(const g of people){act(g,dt,g==(who?who.g:npc)&&mode=='walk'&&nm.textContent==(who?who.n:S[i].n)&&!box.hidden);if(g.userData.sit)sit(g);
+  if(g.userData.fall){const s=Math.sin(u*5);for(const d of[-1,1]){const n=d<0?'Left':'Right';bend(g,n+'Arm',AZ,-d*(1.5+.2*s*d));bend(g,n+'UpLeg',AX,-.5+.35*s*d);bend(g,n+'Leg',AX,.8-.3*s*d)}}}
+ if(mode=='cab'){if(Ride.tick(u,dt,k)&&G.player&&G.player.g)warp()}
+ else if(mode=='warp'){if(TUNNEL.tick(u,dt,loaded(next))){TUNNEL.end();i=next;show()}}
+ if(spin)spin.rotation.z+=.03*k;
+ puffs.forEach(([m,x,y,z,o,r,b,p])=>{const q=(t/150/b+o)%1;m.position.set(x+q*1.5*b,y+q*3.5*b,z+q*2*b);m.scale.setScalar(r*(.4+q*2*b));m.material.opacity=p*Math.min(1,q*8)*(1-q)});
+ R.shadowMap.needsUpdate=++tick%2==0; // เงาอัปเดตเฟรมเว้นเฟรม ตาแทบไม่เห็นความต่าง
+ R.render(scene,cam)}
+function show(){face=false;who=null;const s=S[i];close();mode='card';build(s);Ride.arrive(i);slow=seen=0;const up=Math.min(devicePixelRatio,2,res/.82);if(up>res){res=up;size()} // ถึงสถานีใหม่ ลองเพิ่มความละเอียดคืนหนึ่งขั้น
+ cam.position.set(0,1.7,3);Play.place();pitch=0;yaw=-.18;place.innerHTML=`ค.ศ. ${s.y} <b>${s.p}</b>`;use.hidden=joy.hidden=true;
+ card.hidden=false;card.className='p';card.innerHTML=`<h1>${s.y}</h1><b class="city">${s.p}</b><p>${B[i][0].split('|').join('<br>')}</p>`;whistle();
+ Play.save();button(card,i?'ก้าวลงจากรถไฟ':'เริ่มเดิน',()=>{card.hidden=true;mode='walk';Play.walk();if(!i)say('คุณ (ในใจ)','ซื้อตั๋วไปเชียงใหม่แล้ว เดินไปหานายสถานีกันเถอะ ใช้จอยด้านซ้ายเดิน ปัดจอเพื่อหันมอง',[['ตกลง',close]],'you-1')})}
+
+let jid=null,lid=null,lx,ly;
+function stick(e){const r=joy.getBoundingClientRect();let x=(e.clientX-r.left-r.width/2)/45,y=(e.clientY-r.top-r.height/2)/45;const l=Math.hypot(x,y);if(l>1){x/=l;y/=l}jx=x;jy=y;knob.style.transform=`translate(${x*36}px,${y*36}px)`}
+joy.onpointerdown=e=>{jid=e.pointerId;joy.setPointerCapture(jid);stick(e)};
+joy.onpointermove=e=>{if(e.pointerId==jid)stick(e)};
+joy.onpointerup=joy.onpointercancel=()=>{jid=null;jx=jy=0;knob.style.transform=''};
+c.onpointerdown=e=>{lid=e.pointerId;lx=e.clientX;ly=e.clientY;c.setPointerCapture(lid)};
+c.onpointermove=e=>{if(e.pointerId!=lid||!e.buttons||mode!='walk'||document.pointerLockElement)return;yaw-=(e.clientX-lx)*.006;pitch=Math.max(-.7,Math.min(.7,pitch-(e.clientY-ly)*.004));lx=e.clientX;ly=e.clientY};
+use.onclick=()=>{if(mode=='warp'){TUNNEL.skip();if(loaded(next))use.hidden=true;else use.textContent='กำลังโหลด…'}else if(mode=='cab'){if(G.player&&G.player.g)warp();else use.textContent='กำลังโหลด…'}else if(use.textContent.includes('ป้า')||use.textContent=='ซื้อชาไทย')Tea.talk();else talk()};
+// ไอคอนลำโพง: กดเพื่อเปิดหรือปิดเสียง
+const speaker=()=>'<svg viewBox="0 0 24 24"><path d="M4 9.5v5h3.5L12 18.5v-13L7.5 9.5z" fill="currentColor"/>'+(mute?'<path d="M16 9.5l5 5M21 9.5l-5 5"/>':'<path d="M15.5 9a4.5 4.5 0 0 1 0 6M18.3 6.2a8.5 8.5 0 0 1 0 11.6"/>')+'</svg>';
+function sound(){snd.innerHTML=speaker();snd.classList.toggle('off',mute);snd.title=mute?'เปิดเสียง':'ปิดเสียง';snd.setAttribute('aria-label',snd.title)}
+snd.onclick=()=>{mute=!mute;if(mute)hush();sound()};sound();
+// พอสเกม: หยุดภาพ เสียง และเวลาของคัตซีนทั้งหมด แล้วเล่นต่อจากจุดเดิม
+let paused=0,cut=false;
+function pause(on){if(!!paused==on)return;if(on){paused=performance.now();cut=voiced&&!au.paused;au.pause();if(ac)ac.suspend().catch(()=>{});return}
+ const d=performance.now()-paused;paused=0;t0+=d;if(clip0)clip0+=d;if(ac)ac.resume().catch(()=>{});if(cut&&voiced&&!mute){const p=au.play();if(p)p.catch(()=>voiced=false)}}
+function size(){R.setPixelRatio(res);R.setSize(c.clientWidth,c.clientHeight,false);cam.aspect=c.clientWidth/c.clientHeight;cam.fov=cam.aspect<.8?82:68;cam.updateProjectionMatrix()}
+// การ์ดจอหลุด (หน่วยความจำเต็ม): เก็บความคืบหน้าแล้วให้โหลดใหม่ แทนที่จะค้างหน้าจอดำ
+c.addEventListener('webglcontextlost',e=>{e.preventDefault();Play.lost()});
+onresize=()=>{size();if(paused)R.render(scene,cam)};size();
+card.hidden=false;
+card.innerHTML='<h1>รถไฟข้ามเวลา</h1><p>ปฏิวัติวิทยาศาสตร์และอุตสาหกรรม<br>แนะนำให้เปิดเสียง</p><small>บทพูดตัวละครแต่งขึ้นจากข้อมูลประวัติศาสตร์<br>เสียงพากย์สร้างด้วย AI (Google Gemini TTS)<br>โมเดล 3 มิติดัดแปลงจากผลงานของ <a href="https://polyfork.dev" target="_blank" rel="noopener">Polyfork</a> และต้นไม้ของ LOLIPOP (<a href="https://creativecommons.org/licenses/by/4.0/deed.th" target="_blank" rel="noopener">CC BY 4.0</a>) <a href="CREDITS.txt" target="_blank" rel="noopener">เครดิตทั้งหมด</a></small>';
+const start=document.createElement('button');start.textContent='กำลังโหลด…';start.disabled=true;card.append(start);
+(async()=>{if(location.protocol=='file:'){start.textContent='ต้องเปิดผ่านเว็บ ดูวิธีใน README.txt';return}
+ const slowNet=setTimeout(()=>start.textContent='กำลังโหลด… (เน็ตช้า รอสักครู่)',9000);await Promise.all([ready(0),new Promise(r=>document.readyState=='complete'?r():addEventListener('load',r)).then(()=>Ride.ready()),document.fonts?Promise.race([Promise.all([document.fonts.load('700 44px Sarabun','รถ'),document.fonts.load('700 44px Charm','เชียงใหม่'),document.fonts.load('700 44px "Dancing Script"','Padua')]).catch(()=>{}),wait(6000)]):0]);clearTimeout(slowNet);
+ build(S[0]);cam.position.set(0,1.7,3);mode='card';loop();start.textContent='เริ่มเกม';start.disabled=false;
+ const wake=()=>{try{ac=ac||new(window.AudioContext||window.webkitAudioContext)();ac.resume()}catch(e){}unlock();Ride.unlock()};
+ start.onclick=()=>{wake();show();Play.howto()};
+ // เคยเล่นค้างไว้ (ปิดหน้า หรือเครื่องโหลดหน้าใหม่เอง): เล่นต่อจากสถานีล่าสุดได้
+ const old=Play.saved();if(old){start.textContent='เริ่มใหม่ตั้งแต่ต้น';const go=document.createElement('button');go.className='go';go.textContent=`เล่นต่อที่ ${S[old.i].p} ค.ศ. ${S[old.i].y}`;start.before(go);
+  go.onclick=async()=>{wake();go.disabled=start.disabled=true;go.textContent='กำลังโหลด…';await ready(old.i);Play.restore(old);show()};await ready(old.i)}
+ // ที่เหลือโหลดเบื้องหลัง: สถานีถัดไปจากที่ผู้เล่นอยู่มาก่อนเสมอ
+ await model('player').catch(()=>{});for(;;){const n=[...S.keys()].map(k=>(i+1+k)%8).find(k=>!loaded(k));if(n==null)break;await ready(n)}})();
+</script>
+<script src="ride.js"></script>
+<script src="tea.js"></script>
+<script src="play.js"></script>
+</body>
+</html>

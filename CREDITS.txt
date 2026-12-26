@@ -1,0 +1,354 @@
+TIME TRAIN - CREDITS
+
+3D MODELS
+All models below are by Polyfork (https://polyfork.dev), made by Lucas Martinic.
+Licence: Creative Commons Attribution 4.0 (CC BY 4.0)
+https://creativecommons.org/licenses/by/4.0/
+They were changed for this game; each entry says how.
+They are our own mixes: Polyfork did not make or approve these versions,
+and the people shown are not portraits.
+
+models/station.glb - Station master (stop 1)
+  from "Seated brass player"  https://polyfork.dev/asset/seated-brass-player-base
+  from "Standing percussionist"  https://polyfork.dev/asset/standing-percussionist-base
+  from "Doorman"  https://polyfork.dev/asset/doorman-3f2e09
+  changes: recoloured, parts combined, mouth and eye shapes added
+
+models/galileo.glb - Galileo Galilei
+  from "Human mage"  https://polyfork.dev/asset/human-mage-base
+  from "Opera baritone"  https://polyfork.dev/asset/opera-baritone-base
+  changes: recoloured, parts combined, mouth and eye shapes added
+
+models/newton.glb - Isaac Newton
+  from "Caroler"  https://polyfork.dev/asset/caroler-base
+  from "Audience gentleman"  https://polyfork.dev/asset/audience-gentleman-base
+  from "Harpist"  https://polyfork.dev/asset/harpist-base
+  changes: recoloured, parts combined, mouth and eye shapes added
+
+models/watt.glb - James Watt
+  from "Conductor"  https://polyfork.dev/asset/conductor-base
+  changes: recoloured, parts combined, mouth and eye shapes added
+
+models/stephenson.glb - George Stephenson
+  from "Seated woodwind player"  https://polyfork.dev/asset/seated-woodwind-player-base
+  from "Shopper"  https://polyfork.dev/asset/shopper-base
+  from "Stage Magician"  https://polyfork.dev/asset/stage-magician-2ecd48
+  changes: recoloured, parts combined, mouth and eye shapes added
+
+models/mary.glb - Mary, the mill girl
+  from "Teen audience member"  https://polyfork.dev/asset/teen-audience-member-base
+  changes: recoloured, parts combined, mouth and eye shapes added
+
+models/edison.glb - Thomas Edison
+  from "Audience gentleman"  https://polyfork.dev/asset/audience-gentleman-base
+  changes: recoloured, parts combined, mouth and eye shapes added
+
+models/aunt.glb - The Thai tea seller (every stop)
+  from "Elderly audience member"  https://polyfork.dev/asset/elderly-audience-member-base
+  from "Farmer"  https://polyfork.dev/asset/farmer-base
+  changes: recoloured, parts combined, mouth and eye shapes added
+  Her cart, cups and signs were modelled for this game (tea.js).
+
+models/player.glb - The player, falling through the tunnel
+  from "Kite kid"  https://polyfork.dev/asset/kite-kid-base
+  changes: recoloured, held items removed
+
+models/shopper.glb - Passer-by and passenger
+  from "Shopper"  https://polyfork.dev/asset/shopper-base
+  changes: optimised
+
+models/teen.glb - Passer-by and passenger
+  from "Teen audience member"  https://polyfork.dev/asset/teen-audience-member-base
+  changes: optimised
+
+models/lady.glb - Passer-by
+  from "Seated string player"  https://polyfork.dev/asset/seated-string-player-base
+  changes: recoloured, held items removed
+
+models/gent.glb - Passer-by
+  from "Concert pianist"  https://polyfork.dev/asset/concert-pianist-base
+  from "Stage Magician"  https://polyfork.dev/asset/stage-magician-2ecd48
+  changes: recoloured, held items removed
+
+models/traveller.glb - Passer-by
+  from "Caroler"  https://polyfork.dev/asset/caroler-base
+  changes: recoloured, held items removed
+
+models/express.glb - The red express
+  from "Tender Steam Locomotive"  https://polyfork.dev/asset/tender-steam-locomotive-8e2a82
+  from "Coal Tender"  https://polyfork.dev/asset/coal-tender-0e3647
+  from "Passenger Carriage"  https://polyfork.dev/asset/passenger-carriage-de9d58
+  changes: recoloured crimson and gold, joined into one train
+
+models/locomotion.glb - The 1825 train
+  from "Coal Tender"  https://polyfork.dev/asset/coal-tender-0e3647
+  from "Mine Cart"  https://polyfork.dev/asset/mine-cart-21d7f0
+  from "Barrel"  https://polyfork.dev/asset/barrel-8d63c4
+  changes: wheels, barrel and wagon bodies reused, resized and recoloured; engine modelled for this game
+
+The engine in models/locomotion.glb was modelled for this game. It is a simple
+likeness of Locomotion No. 1 (1825), not an exact replica.
+
+SCENERY
+scenery/props.glb - Benches, lamps, carts, fences and other small things
+  By Polyfork (https://polyfork.dev), CC BY 4.0. Changes: colours softened, joined into one file.
+  bench: https://polyfork.dev/asset/station-bench-5f56b4
+  parkbench: https://polyfork.dev/asset/park-bench-dc8b62
+  lamp: https://polyfork.dev/asset/station-lamp-post-7d14dd
+  oillamp: https://polyfork.dev/asset/street-oil-lamp-d246ea
+  clock: https://polyfork.dev/asset/station-clock-post-eaaf63
+  bookstall: https://polyfork.dev/asset/platform-bookstall-8598bf
+  trolley: https://polyfork.dev/asset/luggage-trolley-0bb740
+  trunk: https://polyfork.dev/asset/travelling-trunk-2616ab
+  suitcase: https://polyfork.dev/asset/spinner-suitcase-1a55f1
+  barrel: https://polyfork.dev/asset/oak-barrel-b65311
+  crate: https://polyfork.dev/asset/wooden-crate-e46521
+  freight: https://polyfork.dev/asset/freight-crate-and-sack-f49cbb
+  sack: https://polyfork.dev/asset/grain-sack-401d96
+  stall: https://polyfork.dev/asset/market-stall-94937d
+  cart: https://polyfork.dev/asset/ox-cart-9c857f
+  hay: https://polyfork.dev/asset/haystack-77b0dd
+  horse: https://polyfork.dev/asset/draft-horse-519160
+  fountain: https://polyfork.dev/asset/plaza-fountain-5a5f6e
+  picket: https://polyfork.dev/asset/picket-fence-run-9310c1
+  rail: https://polyfork.dev/asset/split-rail-fence-run-87da39
+  wall: https://polyfork.dev/asset/low-stone-wall-8a8ea3
+  palm: https://polyfork.dev/asset/palm-tree-a307da
+  olive: https://polyfork.dev/asset/potted-olive-tree-7eee05
+  flowers: https://polyfork.dev/asset/station-garden-bed-d369e3
+  windmill: https://polyfork.dev/asset/windmill-3aad49
+  thatched: https://polyfork.dev/asset/thatched-cottage-0e63f5
+  church: https://polyfork.dev/asset/clapboard-church-03a6f5
+  smithy: https://polyfork.dev/asset/blacksmith-s-shop-9c5f43
+
+scenery/plants.glb, scenery/leaves.webp, scenery/bark.jpg - Trees, bushes and grass
+  By LOLIPOP (@lolipop_1707 on Sketchfab), CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+  Changes: a few plants picked out, simplified and joined, leaf pictures packed into one.
+  https://sketchfab.com/3d-models/oak-trees-pack-17var-lods-seasons-gameready-a5e4e64f9f1d4089bdcc6170a9333393
+  https://sketchfab.com/3d-models/pine-trees-pack-lowpoly-game-ready-lods-e1e9c07b8e2e445c943fec660beefba2
+  https://sketchfab.com/3d-models/bush-models-pack-gameready-lods-f2d9ffd3e6a94cf0b9464ccd66a4c2f8
+  https://sketchfab.com/3d-models/grass-pack-lowpoly-game-ready-422f42f618d342c6958b02613dc57403
+
+scenery/*.jpg - Photos of brick, stone, ground and sky (CC0, free to use)
+  ambientCG (https://ambientcg.com): Bricks051, Bricks060, PavingStones038
+  Poly Haven (https://polyhaven.com): concrete_pavement_02, plaster_grey_04,
+  leafy_grass, forrest_ground_01, rocky_trail, brown_planks_04, floor_tiles_08
+  Sky: Kloofendal 48d Partly Cloudy (Pure Sky), Poly Haven, by Greg Zaal and Jarod Guest.
+  Changes: made smaller; the sky was recoloured for haze, smoke, dusk and night.
+
+The buildings, roofs, windows, bridges and skylines are drawn by the game (world.js).
+They suggest each time and place; they are not exact copies of real buildings.
+
+TRAIN RIDE (ride.js, ride/)
+Carriages, year board and views are drawn by the game. The last train's carriage is inspired by the
+State Railway of Thailand's Uttrawithi (train 9/10, Bangkok-Chiang Mai); it is not an exact copy.
+ride/wood, panel, plush, carpet (.jpg) - mixed from ambientCG (https://ambientcg.com) Wood048, Fabric031, Carpet011, CC0
+ride/ceiling, leather-n, lino (.jpg) - made for this game
+ride/rumble.mp3 - ProductionNow, https://freesound.org/people/ProductionNow/sounds/455045/ CC0
+ride/horn.mp3 - kangaroovindaloo, https://freesound.org/people/kangaroovindaloo/sounds/278176/ CC0
+ride/door.mp3 - Lunardrive, https://freesound.org/people/Lunardrive/sounds/48980/ CC0
+ride/birds.mp3 - Nox_Sound, https://freesound.org/people/Nox_Sound/sounds/570492/ CC0
+ride/crickets.mp3 - sengjinn , https://freesound.org/people/sengjinn/sounds/175020/   CC0 1.0 
+ride/whistle, chuff, steam, bell (.mp3) - built from scratch for this game (tools/ride.py)
+ride/crowd.mp3 - the game's own AI voice clips layered until no word can be made out
+The CC0 sounds came through the npm package com.mavrodiev.asset-library; they were cut, looped and filtered.
+
+TIME TUNNEL
+
+Drawing, shaders, clocks and gears: made for this game, no outside artwork.
+
+Sounds in tunnel/*.mp3, cut and mixed from Freesound recordings, all CC0 1.0
+(taken from the npm package com.mavrodiev.asset-library):
+  Deep drone         Fission9         https://freesound.org/people/Fission9/sounds/567220/
+  Wind in corridor   joseph.larralde  https://freesound.org/people/joseph.larralde/sounds/352421/
+  Clock ticking      olver            https://freesound.org/people/olver/sounds/130388/
+  Thunder strike     loganzsound      https://freesound.org/people/loganzsound/sounds/840628/
+  Low boom           NenadSimic       https://freesound.org/people/NenadSimic/sounds/149966/
+  Cymbal swell       rubberduckie     https://freesound.org/people/rubberduckie/sounds/219836/
+  Tibetan bowl       dersinnsspace    https://freesound.org/people/dersinnsspace/sounds/421829/
+  Train passing      felix.blume      https://freesound.org/people/felix.blume/sounds/237782/
+
+Photos in tunnel/photos.jpg, cropped, listed as public domain or CC0 on Wikimedia Commons:
+  2009 Hubble: NASA, STS-125 crew        https://commons.wikimedia.org/wiki/File:HST-SM4.jpeg
+  1972 Earth: NASA, Apollo 17 crew       https://commons.wikimedia.org/wiki/File:The_Earth_seen_from_Apollo_17.jpg
+  1946 ENIAC: U.S. Army photographer     https://commons.wikimedia.org/wiki/File:Classic_shot_of_the_ENIAC.jpg
+  1909 Mill children, Macon: Lewis Hine  https://commons.wikimedia.org/wiki/File:Mill_Children_in_Macon_2.jpg
+  1904 Railway in Siam (book photo)      https://commons.wikimedia.org/wiki/File:Siam_1904_b_%2811%29.jpg
+  1825 Opening of the S&DR: John Dobbin  https://commons.wikimedia.org/wiki/File:Opening_of_the_Stockton_and_Darlington_Railway.jpg
+  1815 Stephenson's safety lamp (print)  https://commons.wikimedia.org/wiki/File:Tracts_vol_19_p32-33_George_Stephenson's_safety_lamp.jpg
+  1689 Isaac Newton: Godfrey Kneller     https://commons.wikimedia.org/wiki/File:GodfreyKneller-IsaacNewton-1689.jpg
+  1687 Principia: the listed licence is CC0  https://commons.wikimedia.org/wiki/File:NewtonsPrincipia.jpg
+
+CITY OBJECTS AND BOOK PHOTOS (list made by tools/credits.py)
+Objects are by Polyfork (https://polyfork.dev), CC BY 4.0. Changes: colours softened, joined into one file per city.
+scenery/p0.glb - Bangkok
+  stall: https://polyfork.dev/asset/mercado-stall-6e6ba3
+  foodcart: https://polyfork.dev/asset/ramen-yatai-stall-53974b
+  parasol: https://polyfork.dev/asset/cafe-parasol-61a313
+  vend: https://polyfork.dev/asset/vending-machine-471c29
+  streetlamp: https://polyfork.dev/asset/street-lamp-136745
+  billboard: https://polyfork.dev/asset/rooftop-billboard-48a23e
+scenery/p1.glb - Padua
+  mount: https://polyfork.dev/asset/saddled-horse-da86d3
+  riverboat: https://polyfork.dev/asset/flat-river-boat-6bac37
+  rowboat: https://polyfork.dev/asset/rowboat-c42d85
+  handcart: https://polyfork.dev/asset/wooden-hand-cart-3ae5b5
+  basket: https://polyfork.dev/asset/basket-of-produce-7420cf
+  basket2: https://polyfork.dev/asset/woven-storage-basket-983d80
+  jug: https://polyfork.dev/asset/clay-wine-jug-b4ebd3
+  table: https://polyfork.dev/asset/timber-trestle-table-024d88
+  well: https://polyfork.dev/asset/crypt-well-head-d368f3
+  lantern: https://polyfork.dev/asset/hooded-lantern-b60021
+  torch: https://polyfork.dev/asset/wall-torch-sconce-6ddb52
+  plank: https://polyfork.dev/asset/plank-bench-c46528
+scenery/p2.glb - Cambridge
+  punt: https://polyfork.dev/asset/flat-river-boat-6bac37
+  rowboat: https://polyfork.dev/asset/wooden-rowboat-916981
+  basket: https://polyfork.dev/asset/basket-of-produce-7420cf
+scenery/p3.glb - Birmingham
+  wagon: https://polyfork.dev/asset/four-wheel-wagon-adb946
+  barrow: https://polyfork.dev/asset/ore-barrow-3e2464
+  pump: https://polyfork.dev/asset/hand-water-pump-448037
+  anvil: https://polyfork.dev/asset/anvil-0ad53c
+  saddled: https://polyfork.dev/asset/saddled-horse-da86d3
+  trough: https://polyfork.dev/asset/stone-water-trough-aeabaa
+  coach: https://polyfork.dev/asset/stagecoach-94db88
+scenery/p4.glb - Darlington
+  saddled: https://polyfork.dev/asset/saddled-horse-da86d3
+  coach: https://polyfork.dev/asset/stagecoach-94db88
+  wagon: https://polyfork.dev/asset/four-wheel-wagon-adb946
+  dog: https://polyfork.dev/asset/farm-dog-723730
+  barrow: https://polyfork.dev/asset/wheelbarrow-0f8406
+  trough: https://polyfork.dev/asset/stone-water-trough-aeabaa
+  barn: https://polyfork.dev/asset/timber-barn-90b3ce
+  well: https://polyfork.dev/asset/country-well-8feec8
+scenery/p5.glb - Manchester
+  crane: https://polyfork.dev/asset/yard-crane-316e4a
+  wagon: https://polyfork.dev/asset/four-wheel-wagon-adb946
+  pump: https://polyfork.dev/asset/hand-water-pump-448037
+  dog: https://polyfork.dev/asset/farm-dog-723730
+  barrow: https://polyfork.dev/asset/wheelbarrow-0f8406
+  handcart: https://polyfork.dev/asset/wooden-hand-cart-3ae5b5
+scenery/p6.glb - Menlo Park
+  rowan: https://polyfork.dev/asset/bare-mountain-rowan-10e72e
+  wagon: https://polyfork.dev/asset/buckboard-wagon-59ec16
+  horse2: https://polyfork.dev/asset/saddled-horse-da86d3
+  logs: https://polyfork.dev/asset/snow-capped-log-pile-8719e7
+  pump: https://polyfork.dev/asset/hand-water-pump-448037
+  outhouse: https://polyfork.dev/asset/forest-outhouse-e968d1
+  tank: https://polyfork.dev/asset/water-tower-on-a-dbc730
+  freightcart: https://polyfork.dev/asset/four-wheel-wagon-adb946
+
+Book photos are from Wikimedia Commons and Wellcome Collection (https://wellcomecollection.org). Changes: made smaller, dark edges cut. Licence texts: https://creativecommons.org/licenses/
+books/0.json - Bangkok
+  0-station.jpg: "0005512-สถานีกรุงเทพ.jpg" by Preecha.MJ, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:0005512-%E0%B8%AA%E0%B8%96%E0%B8%B2%E0%B8%99%E0%B8%B5%E0%B8%81%E0%B8%A3%E0%B8%B8%E0%B8%87%E0%B9%80%E0%B8%97%E0%B8%9E.jpg
+  0-king.jpg: "King Chulalongkorn wears Raj Pattern Costume Photo Kaulfuss 1890.jpg" by August E. Kaulfuss, Public domain, https://commons.wikimedia.org/wiki/File:King_Chulalongkorn_wears_Raj_Pattern_Costume_Photo_Kaulfuss_1890.jpg
+  0-track.jpg: "Siam 1904 b (11).jpg" by G. P. Putnam's Sons (1904), Public domain, https://commons.wikimedia.org/wiki/File:Siam_1904_b_%2811%29.jpg
+  0-hall.jpg: "Hua Lamphong Interior.jpg" by Alexander Klink, CC BY 4.0, https://commons.wikimedia.org/wiki/File:Hua_Lamphong_Interior.jpg
+  0-tunnel.jpg: "Khun Tan Tunnel (I).jpg" by Supanut Arunopra, CC BY 4.0, https://commons.wikimedia.org/wiki/File:Khun_Tan_Tunnel_%28I%29.jpg
+  0-aphiwat.jpg: "202402 Tracks 8,9 of Krung Thep Aphiwat Central Station.jpg" by MNXANL, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:202402_Tracks_8%2C9_of_Krung_Thep_Aphiwat_Central_Station.jpg
+  0-khuntan.jpg: "Khun Tan railway.jpg" by Houghton Mifflin Harcourt (1927), Public domain, https://commons.wikimedia.org/wiki/File:Khun_Tan_railway.jpg
+  0-loco.jpg: "Steam locomotive in Warin Chamrap.jpg" by Ilya Plekhanov, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Steam_locomotive_in_Warin_Chamrap.jpg
+  0-drw52tt6.jpg: "Prince Chulalongkorn of Siam [Thailand] (seated, centre), with Prince Bhanugrangsi Savanwongse (standing next to him) and Prince Kasemsan So" by John Thomson (Wellcome Collection), Public domain, https://wellcomecollection.org/works/jumbcw89
+  7-line.jpg: "Khun Tan railway" by Houghton Mifflin Harcourt, Public domain, https://commons.wikimedia.org/wiki/File:Khun_Tan_railway.jpg
+  0-gm4bdnuu.jpg: "Pechaburi, Siam [Thailand]. Photograph, 1981, from a negative by John Thomson, 1865." by John Thomson (Wellcome Collection), Public domain, https://wellcomecollection.org/works/farq4frh
+  7-train.jpg: "CSY5213" by Jakkaphat Kliangthisong, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:CSY5213.jpg
+books/1.json - Padua
+  1-portrait.jpg: "Justus Sustermans - Portrait of Galileo Galilei, 1636" by Justus Sustermans, Public domain, https://commons.wikimedia.org/wiki/File:Justus_Sustermans_-_Portrait_of_Galileo_Galilei%2C_1636.jpg
+  1-bo.jpg: "Cortile Antico di Palazzo del Bo - Padova" by Memi26, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Cortile_Antico_di_Palazzo_del_Bo_-_Padova.JPG
+  1-ptolemy.jpg: "Cellarius ptolemaic system" by Jan van Loon, Public domain, https://commons.wikimedia.org/wiki/File:Cellarius_ptolemaic_system.jpg
+  1-helio.jpg: "De Revolutionibus manuscript p9b" by Nicolaus Copernicus, Public domain, https://commons.wikimedia.org/wiki/File:De_Revolutionibus_manuscript_p9b.jpg
+  1-telescope.jpg: "Τηλεσκόπια Γαλιλαίου 0623" by C messier, CC BY 4.0, https://commons.wikimedia.org/wiki/File:%CE%A4%CE%B7%CE%BB%CE%B5%CF%83%CE%BA%CF%8C%CF%80%CE%B9%CE%B1_%CE%93%CE%B1%CE%BB%CE%B9%CE%BB%CE%B1%CE%AF%CE%BF%CF%85_0623.jpg
+  1-sketch.jpg: "Galileo's sketches of the moon" by Galileo Galilei, Public domain, https://commons.wikimedia.org/wiki/File:Galileo%27s_sketches_of_the_moon.png
+  1-nuncius.jpg: "Sidereus Nuncius 1610.Galileo" by Galileo Galilei, Public domain, https://commons.wikimedia.org/wiki/File:Sidereus_Nuncius_1610.Galileo.jpg
+  1-dialogue.jpg: "Galileos Dialogue Title Page" by Giovanni Battista Landini, Public domain, https://commons.wikimedia.org/wiki/File:Galileos_Dialogue_Title_Page.png
+  1-trial.jpg: "Galileo before the Holy Office" by Joseph-Nicolas Robert-Fleury, Public domain, https://commons.wikimedia.org/wiki/File:Galileo_before_the_Holy_Office.jpg
+  1-webb.jpg: "NASA’s Webb Reveals Cosmic Cliffs, Glittering Landscape of Star Birth" by NASA, ESA, CSA, STScI, Public domain, https://commons.wikimedia.org/wiki/File:NASA%E2%80%99s_Webb_Reveals_Cosmic_Cliffs%2C_Glittering_Landscape_of_Star_Birth.jpg
+  1-moons.jpg: "The Galilean satellites (the four largest moons of Jupiter)" by NASA/JPL/DLR, Public domain, https://commons.wikimedia.org/wiki/File:The_Galilean_satellites_%28the_four_largest_moons_of_Jupiter%29.tif
+  1-jmqww97w.jpg: "Astronomy: Galileo, after using the telescope on the bell-tower of St Mark's Square, Venice, demonstrates his findings to the Doge, 1609. En" by Jacques Philippe Le bas (Wellcome Collection), Public domain, https://wellcomecollection.org/works/rfcvbyc9
+  1-demumw4c.jpg: "Optics: diagrams of reflection and refraction of light. Coloured engraving by R. & E. Williamson, 1820." by R & E Williamson. (Wellcome Collection), Public domain, https://wellcomecollection.org/works/qyrdwgfw
+books/2.json - Cambridge
+  2-portrait.jpg: "GodfreyKneller-IsaacNewton-1689" by Godfrey Kneller, Public domain, https://commons.wikimedia.org/wiki/File:GodfreyKneller-IsaacNewton-1689.jpg
+  2-woolsthorpe.jpg: "Woolsthorpe Manor - west facade" by DeFacto, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Woolsthorpe_Manor_-_west_facade.jpg
+  2-opticks.jpg: "Opticks" by ไม่ระบุผู้ถ่าย (หนังสือของไอแซก นิวตัน), Public domain, https://commons.wikimedia.org/wiki/File:Opticks.jpg
+  2-telescope.jpg: "NewtonsTelescopeReplica" by Andrew Dunn (Solipsist), CC BY-SA 2.0, https://commons.wikimedia.org/wiki/File:NewtonsTelescopeReplica.jpg
+  2-principia.jpg: "NewtonsPrincipia" by Isaac Newton (ตามที่ระบุในหน้าไฟล์), CC0, https://commons.wikimedia.org/wiki/File:NewtonsPrincipia.jpg
+  2-leibniz.jpg: "Christoph Bernhard Francke - Bildnis des Philosophen Leibniz (ca. 1695)" by Christoph Bernhard Francke, Public domain, https://commons.wikimedia.org/wiki/File:Christoph_Bernhard_Francke_-_Bildnis_des_Philosophen_Leibniz_%28ca._1695%29.jpg
+  2-tomb.jpg: "Isaac Newton grave in Westminster Abbey" by Klaus-Dieter Keller, Public domain, https://commons.wikimedia.org/wiki/File:Isaac_Newton_grave_in_Westminster_Abbey.jpg
+  2-hubble.jpg: "HST-SM4" by NASA, ลูกเรือ STS-125 (Ruffnax), Public domain, https://commons.wikimedia.org/wiki/File:HST-SM4.jpeg
+  2-earth.jpg: "The Earth seen from Apollo 17" by NASA, ลูกเรือ Apollo 17, Public domain, https://commons.wikimedia.org/wiki/File:The_Earth_seen_from_Apollo_17.jpg
+  2-trinity.jpg: "Trinity College - Great Court 02" by Rafa Esteve, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Trinity_College_-_Great_Court_02.jpg
+  2-apple.jpg: "Newton's tree, Botanic Gardens, Cambridge" by Azeira, Public domain, https://commons.wikimedia.org/wiki/File:Newton's_tree,_Botanic_Gardens,_Cambridge.JPG
+  2-halley.jpg: "Edmund Halley" by Thomas Murray, Public domain, https://commons.wikimedia.org/wiki/File:Edmund_Halley.gif
+books/3.json - Birmingham
+  3-watt.jpg: "Watt James von Breda" by Carl Frederik von Breda, Public domain, https://commons.wikimedia.org/wiki/File:Watt_James_von_Breda.jpg
+  3-condenser.jpg: "Watts First Condenser" by Dr. Mirko Junge, CC BY 3.0, https://commons.wikimedia.org/wiki/File:Watts_First_Condenser.jpg
+  3-sun.jpg: "Boulton and Watt sun and planet gear" by Andy Dingley, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Boulton_and_Watt_sun_and_planet_gear.jpg
+  3-boulton.jpg: "Matthew Boulton - Carl Frederik von Breda" by Carl Frederik von Breda, Public domain, https://commons.wikimedia.org/wiki/File:Matthew_Boulton_-_Carl_Frederik_von_Breda.jpg
+  3-qc4jr6fs.jpg: "New Hospital and Infirmary, Greenock, Renfrew, Scotland. Coloured wood engraving, 1869." by ไม่ทราบชื่อผู้ทำ (Wellcome Collection), Public domain, https://wellcomecollection.org/works/bjmrt66c
+  3-chsayw3j.jpg: "Engineering: a Newcomen steam-engine. Engraving, 174-." by ไม่ทราบชื่อผู้ทำ (Wellcome Collection), Public domain, https://wellcomecollection.org/works/gwv62367
+  3-aany93ph.jpg: "James Watt. Etching by J. Scott, 1869, after J. E. Lauder." by James Eckford Lauder, Scott, James, 1809?-1858 (Wellcome Collection), Public domain, https://wellcomecollection.org/works/z7zned69
+  3-ttzmghmq.jpg: "James Watt. Engraving after C. F. von Breda, 1792." by Carl Frederik von Breda (Wellcome Collection), Public domain, https://wellcomecollection.org/works/by5hhbyq
+  3-td8azvmg.jpg: "The Soho Manufactory, Birmingham. Etching." by ไม่ทราบชื่อผู้ทำ (Wellcome Collection), Public domain, https://wellcomecollection.org/works/scuv6wt8
+  3-qx2cgbgm.jpg: "Longitudinal section of the Boulton & Watt engine erected at the East London Water Works, Old Ford / Thomas Wicksteed ; G. Gladwin." by Wicksteed, Thomas, Gladwin, George (Wellcome Collection), Public domain, https://wellcomecollection.org/works/y5k3gduv
+  3-dbp92vwj.jpg: "Three men dance in the street as a crowd gathers on Blackfriars Bridge, London, to celebrate the destruction by fire of Albion Mills. Etchin" by Samuel Collings, Barlow, Inigo (Wellcome Collection), Public domain, https://wellcomecollection.org/works/u2cq4nda
+  3-eqk8ahx9.jpg: "A meeting at Exeter Hall on the abolition of the slave trade. Engraving by H. Melville after T.H. Shepherd, ca. 1841." by Thomas Hosmer Shepherd, Melville, Henry, active 1826-1841 (Wellcome Collection), Public domain, https://wellcomecollection.org/works/zqmuvs93
+  3-fr84z6ps.jpg: "A large vehicle (Phoebus's cart), on which is an electrical generator, being pulled along by winged horses with light bulbs on their heads: " by John Tenniel, Joseph Swain (Wellcome Collection), Public domain, https://wellcomecollection.org/works/uj4yqnjk
+  4-locomotion.jpg: "Locomotion No. 1." by Chris55, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Locomotion_No._1..jpg
+  3-gfkzhwye.jpg: "James Watt. Wood engraving by [M. W.] after A. Munro." by Munro, Alexander, 1825-1871. (Wellcome Collection), Public domain, https://wellcomecollection.org/works/hxzwpjb6
+books/4.json - Darlington
+  4-george.jpg: "Alexander Craig (1808-1878) (attributed to) - George Stephenson (1781–1848) - POR 37 - Institution of Mechanical Engineers" by Alexander Craig (เชื่อว่าเป็นผู้วาด), Public domain, https://commons.wikimedia.org/wiki/File:Alexander_Craig_(1808-1878)_(attributed_to)_-_George_Stephenson_(1781%E2%80%931848)_-_POR_37_-_Institution_of_Mechanical_Engineers.jpg
+  4-wylam.jpg: "George Stephenson Cottage - geograph.org.uk - 3363134" by Martin McG, CC BY-SA 2.0, https://commons.wikimedia.org/wiki/File:George_Stephenson_Cottage_-_geograph.org.uk_-_3363134.jpg
+  4-gaunless.jpg: "1823 Gaunless Bridge side" by kitmasterbloke, CC BY 4.0, https://commons.wikimedia.org/wiki/File:1823_Gaunless_Bridge_side.jpg
+  4-lamp.jpg: "Tracts vol 19 p32-33 George Stephenson's safety lamp" by Report upon the Claims of Mr. George Stephenson, Public domain, https://commons.wikimedia.org/wiki/File:Tracts_vol_19_p32-33_George_Stephenson's_safety_lamp.jpg
+  4-pease.jpg: "Edward Pease, railway pioneer" by ไม่ทราบผู้วาด, Public domain, https://commons.wikimedia.org/wiki/File:Edward_Pease,_railway_pioneer.jpg
+  4-skinner.jpg: "Skerne Bridge, Darlington, in 1825, by Revd. John Skinner" by Revd John Skinner, Public domain, https://commons.wikimedia.org/wiki/File:Skerne_Bridge,_Darlington,_in_1825,_by_Revd._John_Skinner.jpg
+  4-locomotion.jpg: "Locomotion No. 1." by Chris55, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Locomotion_No._1..jpg
+  4-opening.jpg: "Opening of the Stockton and Darlington Railway" by John Dobbin, Public domain, https://commons.wikimedia.org/wiki/File:Opening_of_the_Stockton_and_Darlington_Railway.jpg
+  4-skerne.jpg: "Skerne Railway Bridge South Side May 2021" by Verbarson, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Skerne_Railway_Bridge_South_Side_May_2021.jpg
+  4-rocket.jpg: "Stephenson Rocket at the National Railway Museum York Oct25 01" by Malcolmxl5, CC0, https://commons.wikimedia.org/wiki/File:Stephenson_Rocket_at_the_National_Railway_Museum_York_Oct25_01.jpg
+  4-steam.jpg: "Locomotion Letting Off Steam on Skerne Bridge" by MJAlford98, CC BY 4.0, https://commons.wikimedia.org/wiki/File:Locomotion_Letting_Off_Steam_on_Skerne_Bridge.jpg
+  4-nex8zyw4.jpg: "Hamilton, Ontario: the steam locomotive 'George Stephenson' with representatives of the Great Western Railway of Canada. Wood engraving, 186" by ไม่ทราบชื่อผู้ทำ (Wellcome Collection), Public domain, https://wellcomecollection.org/works/nawbz3p2
+books/5.json - Manchester
+  5-children.jpg: "Mill Children in Macon 2.jpg" by Lewis Hine, Public domain, https://commons.wikimedia.org/wiki/File:Mill_Children_in_Macon_2.jpg
+  5-jenny.jpg: "Spinning Jenny Helmshore 6108.JPG" by Clem Rutter, Rochester, Kent, CC BY 3.0, https://commons.wikimedia.org/wiki/File:Spinning_Jenny_Helmshore_6108.JPG
+  5-mule.jpg: "Mule MOSI Textile Hall 6409.JPG" by Clem Rutter, Rochester, Kent, CC BY 3.0, https://commons.wikimedia.org/wiki/File:Mule_MOSI_Textile_Hall_6409.JPG
+  5-watt.jpg: "Watt James von Breda.jpg" by Carl Frederik von Breda, Public domain, https://commons.wikimedia.org/wiki/File:Watt_James_von_Breda.jpg
+  5-loom.jpg: "Baines 1835-Weaving Shed.png" by T. Allom (วาด), J. Tingle (แกะพิมพ์), Public domain, https://commons.wikimedia.org/wiki/File:Baines_1835-Weaving_Shed.png
+  5-sadler.jpg: "Michael Thomas Sadler by William Robinson.jpg" by William Robinson, Public domain, https://commons.wikimedia.org/wiki/File:Michael_Thomas_Sadler_by_William_Robinson.jpg
+  5-ashley.jpg: "Anthony Ashley-Cooper, 7th Earl, Lock & Whitfield woodburytype, 1876-84.jpg" by Lock & Whitfield, Public domain, https://commons.wikimedia.org/wiki/File:Anthony_Ashley-Cooper%2C_7th_Earl%2C_Lock_%26_Whitfield_woodburytype%2C_1876-84.jpg
+  5-rocket.jpg: "Stephenson Rocket at the National Railway Museum York Oct25 01.jpg" by Malcolmxl5, CC0, https://commons.wikimedia.org/wiki/File:Stephenson_Rocket_at_the_National_Railway_Museum_York_Oct25_01.jpg
+  5-xxb3jjhy.jpg: "Women and children operating cotton-carding machines in a factory. Coloured lithograph after J.R. Barfoot." by Barfoot, James Richard, 1794-1863 (Wellcome Collection), Public domain, https://wellcomecollection.org/works/v6fuy6sr
+  5-dctev2ms.jpg: "People with baskets and sacks pick cotton on a plantation. Coloured lithograph after J.R. Barfoot." by Barfoot, James Richard, 1794-1863 (Wellcome Collection), Public domain, https://wellcomecollection.org/works/mf7r354u
+  5-ts9j95wu.jpg: "Groups of people with different trades and professions making demands for more pay and better working conditions. Coloured lithograph." by ไม่ทราบชื่อผู้ทำ (Wellcome Collection), Public domain, https://wellcomecollection.org/works/nk5gq9ac
+  5-bteasnhg.jpg: "The physical and moral condition of the chil" by ไม่ทราบชื่อผู้ทำ (Wellcome Collection), CC BY 4.0, https://wellcomecollection.org/works/jj9r4qur
+books/6.json - Menlo Park
+  6-phonograph.jpg: "Edison and phonograph edit1" by Levin C. Handy, Public domain, https://commons.wikimedia.org/wiki/File:Edison_and_phonograph_edit1.jpg
+  6-boy.jpg: "Young Thomas Edison" by ไม่ทราบชื่อ, Public domain, https://commons.wikimedia.org/wiki/File:Young_Thomas_Edison.jpg
+  6-lab.jpg: "Menlo Park Laboratory" by Andrew Balet, CC BY-SA 2.5, https://commons.wikimedia.org/wiki/File:Menlo_Park_Laboratory.JPG
+  6-bulb.jpg: "Light bulb Edison 2" by Thomas Edison (Norris Peters), Public domain, https://commons.wikimedia.org/wiki/File:Light_bulb_Edison_2.jpg
+  6-elec.jpg: "Edison incandescent lights" by William J. Hammer, Public domain, https://commons.wikimedia.org/wiki/File:Edison_incandescent_lights.jpg
+  6-swan.jpg: "Joseph-Swan01" by ไม่ทราบชื่อ, Public domain, https://commons.wikimedia.org/wiki/File:Joseph-Swan01.jpg
+  6-jumbo.jpg: "Edisons Jumbo dynamo in Pearl Street NYC" by ไม่ทราบชื่อ, Public domain, https://commons.wikimedia.org/wiki/File:Edisons_Jumbo_dynamo_in_Pearl_Street_NYC.jpg
+  6-tesla.jpg: "Tesla circa 1890" by Napoleon Sarony, Public domain, https://commons.wikimedia.org/wiki/File:Tesla_circa_1890.jpeg
+  6-led.jpg: "LED Filament CloseUp at 5 % power" by wdwd, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:LED_Filament_CloseUp_at_5_%25_power.JPG
+  6-tyaf9x7g.jpg: "A woman is passing a shop selling oil lamps and is knocked off her feet by the blast of an explosion. Etching by Richard Dighton." by Richard Dighton (Wellcome Collection), Public domain, https://wellcomecollection.org/works/p8tqdtg8
+  6-dd7skyrr.jpg: "Thomas Alva Edison. Photograph." by ไม่ทราบชื่อผู้ทำ (Wellcome Collection), Public domain, https://wellcomecollection.org/works/wwy63kks
+  6-nvhteu73.jpg: "Electrical appliances exhibited at the 1882 Electrical Exhibition, including chandeliers and the first telegraph instrument. Wood engraving," by ไม่ทราบชื่อผู้ทำ (Wellcome Collection), Public domain, https://wellcomecollection.org/works/pvwzyswy
+books/7.json - Chiang Mai
+  7-station.jpg: "Chiang Mai Train Station" by Manop, CC BY 3.0, https://commons.wikimedia.org/wiki/File:Chiang_Mai_Train_Station.jpg
+  7-train.jpg: "CSY5213" by Jakkaphat Kliangthisong, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:CSY5213.jpg
+  7-line.jpg: "Khun Tan railway" by Houghton Mifflin Harcourt, Public domain, https://commons.wikimedia.org/wiki/File:Khun_Tan_railway.jpg
+  7-tunnel.jpg: "North western portal at Khun Tan, Lampang-Lamphun" by DocRiver555, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:North_western_portal_at_Khun_Tan,_Lampang-Lamphun.jpg
+  7-medicine.jpg: "Covid-19 vaccination centre at Samyan Mitrtown, Bangkok, Thailand (17 June 2021) 03" by Chainwit., CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Covid-19_vaccination_centre_at_Samyan_Mitrtown,_Bangkok,_Thailand_(17_June_2021)_03.jpg
+  7-transport.jpg: "202402 Tracks 8,9 of Krung Thep Aphiwat Central Station" by MNXANL, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:202402_Tracks_8,9_of_Krung_Thep_Aphiwat_Central_Station.jpg
+  7-eniac.jpg: "Classic shot of the ENIAC" by Unidentified U.S. Army photographer, Public domain, https://commons.wikimedia.org/wiki/File:Classic_shot_of_the_ENIAC.jpg
+  7-children.jpg: "Mill Children in Macon 2" by Lewis Hine, Public domain, https://commons.wikimedia.org/wiki/File:Mill_Children_in_Macon_2.jpg
+  7-solar.jpg: "B.Grimm Yanhee Solar Power Plant" by B.Grimm Group, CC0, https://commons.wikimedia.org/wiki/File:B.Grimm_Yanhee_Solar_Power_Plant.jpg
+  2-earth.jpg: "The Earth seen from Apollo 17" by NASA, ลูกเรือ Apollo 17, Public domain, https://commons.wikimedia.org/wiki/File:The_Earth_seen_from_Apollo_17.jpg
+
+CODE
+three.js r128, including GLTFLoader (https://threejs.org), MIT licence: lib/three-LICENSE.txt
+
+VOICES
+Made with Google Gemini text-to-speech (AI). They are not real recordings.
